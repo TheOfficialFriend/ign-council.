@@ -336,9 +336,9 @@ function openProjectPoll(returnFocus, afterOrder = false) {
 function checkout(code){
   const referral = /^(?!OFTEST001$)[A-Za-z0-9_-]{1,100}$/i.test(code) ? code : '';
   credit.textContent=referral?'Referral code: '+referral:'Referred by The Official Friend';
-  flow.innerHTML='<button type="button">Buy now — £37</button>';
+  flow.innerHTML='<button type="button">Buy now — £47</button>';
   flow.querySelector('button').onclick=()=>{
-    const url=new URL('https://buy.stripe.com/bJe8wP0nv7lE2W28952Ji03');
+    const url=new URL('https://buy.stripe.com/7sY3cv5HPgWe1RYdtp2Ji04');
     if(referral)url.searchParams.set('client_reference_id',referral);
     location.assign(url.href);
   };
