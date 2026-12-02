@@ -51,6 +51,8 @@
   .shelf-bay { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(14px,3vw,32px); padding:clamp(12px,3vw,30px); border:1px solid #567266; border-bottom:0; border-radius:14px 14px 0 0; background:#204338; }
   .shelf-edge { height:14px; border-radius:0 0 5px 5px; background:linear-gradient(#d6a369 0 25%,#a87142 26% 88%,#80512d 89%); box-shadow:0 8px 12px #091d16; }
   .shelf-bay .jacket-gallery { padding:clamp(10px,2vw,20px); border-radius:10px; background:#f2e9d6; min-width:0; }
+  .beige-product-views { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:12px; }
+  .beige-product-views span { display:block; text-align:center; font-size:.8rem; padding-top:6px; }
   .shelf-bay .jacket-gallery img { max-height:none; border-radius:7px; }
   #jacket-details { padding:clamp(14px,3vw,28px); border-radius:10px; background:#fffaf0; }
   .jacket-intro { padding:0; background:transparent; color:#172721; }
@@ -92,7 +94,7 @@
   .comic-phone { display:grid; gap:.45rem; padding:.8rem; border:3px solid #172721; border-radius:15px; background:#fffaf0; box-shadow:4px 4px #172721; font-size:clamp(.7rem,1.6vw,.92rem); }
   .comic-receipt-line { height:3px; background:#7a9387; }
   .comic-receipt-line + .comic-receipt-line { width:68%; }
-  .comic-post-photo { display:block; aspect-ratio:2.4; background:#193b30 url("jacket-cream-navy.webp") center/contain no-repeat; border-radius:4px; }
+  .comic-post-photo { display:block; aspect-ratio:2.4; background:#193b30 url("official-friend-beige-front.jpg") center/contain no-repeat; border-radius:4px; }
   .comic-bubble { display:block; padding:.4rem .6rem; border:2px solid #172721; border-radius:.8rem .8rem .8rem .15rem; background:#fffaf0; font-size:clamp(.7rem,1.6vw,.95rem); font-weight:750; box-shadow:3px 3px #0f2a22; }
   .comic-cloud .comic-bubble:nth-child(2) { justify-self:end; background:#f3cf83; }
   .comic-split { display:grid; grid-template-columns:auto 1fr; column-gap:.45rem; align-items:center; font-size:clamp(.7rem,1.6vw,.95rem); }
@@ -149,14 +151,12 @@
 
 <figure class="jacket-gallery">
   <a class="jacket-comic-preview" href="#experiment-001">
-    <span class="campaign-panel"><img src="experiment-001-cafe-bar-storyboard.png" width="2172" height="724" alt="" style="--offset:-100%"></span>
+    <span class="campaign-panel"><img src="official-friend-beige-cafe-story.png" width="2172" height="724" alt="" style="--offset:-100%"></span>
     <span><strong>How to use your jacket</strong><span>Turn, scan and start a conversation.</span></span>
   </a>
-  <img id="jacket-image" src="jacket-cream-navy.webp" width="1400" height="1400" alt="Cream and navy track jacket with Marketing Genius and Evil Scientist lettering">
-  <p id="jacket-colour" class="jacket-caption">The Genius · Cream &amp; Navy</p>
-  <div class="jacket-swatches" role="group" aria-label="Jacket colour preview">
-    <button type="button" data-colour="cream-navy" aria-label="The Genius, Cream and Navy" aria-pressed="true" style="--swatch:#f6f1e4"></button>
-    <button type="button" data-colour="red-cream" aria-label="The Scientist, Red and Cream" aria-pressed="false" style="--swatch:#79192a"></button>
+  <div class="beige-product-views">
+    <div><img src="official-friend-beige-front.jpg" width="1000" height="1000" alt="Beige track jacket front with navy piping and a green chest lantern"><span>Front</span></div>
+    <div><img src="official-friend-beige-back.jpg" width="1000" height="1000" alt="Beige track jacket back with two green swifts and the friendship QR design"><span>Back</span></div>
   </div>
 </figure>
 <article id="jacket-details">
@@ -193,15 +193,15 @@
   <p class="campaign-intro">Can a jacket be a signal that you’re open to meeting someone?</p>
   <ol class="campaign-steps">
     <li>
-      <div class="campaign-panel"><img src="experiment-001-cafe-bar-storyboard.png" width="2172" height="724" alt="A woman approaches the jacket wearer with her phone lowered." style="--offset:0%"></div>
-      <div class="campaign-caption"><h3>1. Say hello and ask</h3><p>She catches his eye by the café bar. “Hey, I like your jacket. What’s the shield on the back? Can I scan it?”</p></div>
+      <div class="campaign-panel"><img src="official-friend-beige-cafe-story.png" width="2172" height="724" alt="Two people meet by a café counter." style="--offset:0%"></div>
+      <div class="campaign-caption"><h3>1. Say hello and ask</h3><p>Two people meet by the café bar. “Hey, I like your jacket. Can I scan the code on the back?”</p></div>
     </li>
     <li>
-      <div class="campaign-panel"><img src="experiment-001-cafe-bar-storyboard.png" width="2172" height="724" alt="He turns to show the gold QR shield and she aims her phone camera at it." style="--offset:-100%"></div>
-      <div class="campaign-caption"><h3>2. Turn and scan</h3><p>“Sure,” he says, turning so she can see the shield. She opens her camera, points it at the QR code and taps the link that appears.</p></div>
+      <div class="campaign-panel"><img src="official-friend-beige-cafe-story.png" width="2172" height="724" alt="The jacket wearer turns to reveal the swifts and friendship invitation." style="--offset:-100%"></div>
+      <div class="campaign-caption"><h3>2. Turn and scan</h3><p>The wearer turns to show the swifts and QR code. The other person opens their phone camera and taps the link that appears.</p></div>
     </li>
     <li>
-      <div class="campaign-panel"><img src="experiment-001-cafe-bar-storyboard.png" width="2172" height="724" alt="The two laugh together over coffee." style="--offset:-200%"></div>
+      <div class="campaign-panel"><img src="official-friend-beige-cafe-story.png" width="2172" height="724" alt="The two laugh together over coffee." style="--offset:-200%"></div>
       <div class="campaign-caption"><h3>3. Keep talking</h3><p>The QR code gives them an excuse to chat. If they hit it off, all the better. Either way, he’s got a jacket for the cold.</p></div>
     </li>
   </ol>
@@ -212,7 +212,7 @@
   <summary>Comic: How ambassadors get rewarded</summary>
   <ol class="campaign-steps shop-comic">
     <li>
-      <div class="campaign-panel"><img src="experiment-001-cafe-bar-storyboard.png" width="2172" height="724" loading="lazy" alt="The ambassador shows the QR artwork on the jacket." style="--offset:-100%"></div>
+      <div class="campaign-panel"><img src="official-friend-beige-cafe-story.png" width="2172" height="724" loading="lazy" alt="The ambassador shows the QR artwork on the jacket." style="--offset:-100%"></div>
       <div class="campaign-caption"><h3>1. Share the link</h3><p>A customer asks about the jacket. The ambassador shares their personal referral link.</p></div>
     </li>
     <li>
@@ -233,7 +233,7 @@
   <summary>Comic: How word spreads</summary>
   <ol class="campaign-steps shop-comic">
     <li>
-      <div class="campaign-panel"><img src="experiment-001-cafe-bar-storyboard.png" width="2172" height="724" loading="lazy" alt="Two people laugh together after talking about the jacket." style="--offset:-200%"></div>
+      <div class="campaign-panel"><img src="official-friend-beige-cafe-story.png" width="2172" height="724" loading="lazy" alt="Two people laugh together after talking about the jacket." style="--offset:-200%"></div>
       <div class="campaign-caption"><h3>1. A jacket starts a conversation</h3><p>Someone asks about the jacket in a café. It gives them an easy way to say hello and see if there’s a spark.</p></div>
     </li>
     <li>
@@ -284,22 +284,6 @@
   </dialog>
 </template>
 <script>
-const jacketImage = document.querySelector('#jacket-image');
-const colourCaption = document.querySelector('#jacket-colour');
-const swatches = document.querySelectorAll('.jacket-swatches button');
-const colourLabels = { 'cream-navy': 'Cream & Navy', 'red-cream': 'Red & Cream' };
-
-const colourNames = { 'cream-navy': 'The Genius', 'red-cream': 'The Scientist' };
-
-for (const swatch of swatches) {
-  swatch.addEventListener('click', () => {
-    const colour = swatch.dataset.colour;
-    jacketImage.src = 'jacket-' + colour + '.webp';
-    jacketImage.alt = colourLabels[colour] + ' track jacket with Marketing Genius and Evil Scientist lettering';
-    colourCaption.textContent = colourNames[colour] + ' · ' + colourLabels[colour];
-    for (const option of swatches) option.setAttribute('aria-pressed', String(option === swatch));
-  });
-}
 const flow=document.querySelector('#flow');
 const credit=document.querySelector('#credit');
 const valid=code=>/^OFF-[a-f0-9-]{36}$/i.test(code);
