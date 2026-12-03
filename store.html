@@ -53,6 +53,13 @@
   .shelf-bay .jacket-gallery { padding:clamp(10px,2vw,20px); border-radius:10px; background:#f2e9d6; min-width:0; }
   .beige-product-views { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:12px; }
   .beige-product-views span { display:block; text-align:center; font-size:.8rem; padding-top:6px; }
+  .burgundy-product-view { grid-column:1 / -1; width:calc((100% - 10px) / 2); justify-self:center; }
+  .jacket-image-link { display:block; border-radius:7px; cursor:zoom-in; }
+  .jacket-image-link:focus-visible { outline:3px solid #193b30; outline-offset:3px; }
+  .jacket-lightbox { max-width:calc(100% - 2rem); max-height:calc(100dvh - 2rem); padding:.75rem; border:0; border-radius:12px; background:#fffaf0; }
+  .jacket-lightbox::backdrop { background:rgba(0,0,0,.82); }
+  .jacket-lightbox form { display:flex; justify-content:flex-end; margin-bottom:.5rem; }
+  .jacket-lightbox img { width:auto; max-width:100%; height:auto; max-height:calc(100dvh - 7rem); object-fit:contain; border-radius:6px; }
   .shelf-bay .jacket-gallery img { max-height:none; border-radius:7px; }
   #jacket-details { padding:clamp(14px,3vw,28px); border-radius:10px; background:#fffaf0; }
   .jacket-intro { padding:0; background:transparent; color:#172721; }
@@ -155,9 +162,9 @@
     <span><strong>How to use your jacket</strong><span>Turn, scan and start a conversation.</span></span>
   </a>
   <div class="beige-product-views">
-    <div><img src="official-friend-beige-front.jpg" width="1000" height="1000" alt="Beige track jacket front with navy piping and a green chest lantern"><span>Front</span></div>
-    <div><img src="official-friend-beige-back.jpg" width="1000" height="1000" alt="Beige track jacket back with two green swifts and the friendship QR design"><span>Back</span></div>
-    <div><img src="official-friend-red-front.webp" width="1400" height="1400" loading="lazy" alt="Burgundy track jacket front with cream lettering and lantern"><span>Burgundy · Front</span></div>
+    <div><a class="jacket-image-link" href="official-friend-beige-front.jpg" aria-label="Enlarge Beige track jacket front with navy piping and a green chest lantern"><img src="official-friend-beige-front.jpg" width="1000" height="1000" alt="Beige track jacket front with navy piping and a green chest lantern"></a><span>Front</span></div>
+    <div><a class="jacket-image-link" href="official-friend-beige-back.jpg" aria-label="Enlarge Beige track jacket back with two green swifts and the friendship QR design"><img src="official-friend-beige-back.jpg" width="1000" height="1000" alt="Beige track jacket back with two green swifts and the friendship QR design"></a><span>Back</span></div>
+    <div class="burgundy-product-view"><a class="jacket-image-link" href="official-friend-red-front.webp" aria-label="Enlarge Burgundy track jacket front with cream lettering and lantern"><img src="official-friend-red-front.webp" width="1400" height="1400" loading="lazy" alt="Burgundy track jacket front with cream lettering and lantern"></a><span>Burgundy · Front</span></div>
   </div>
 </figure>
 <article id="jacket-details">
@@ -365,4 +372,28 @@ if (pollUrl.searchParams.get('poll') === 'london') {
   document.querySelector('.jacket-comic-preview').addEventListener('click', () => {
     document.getElementById('experiment-001').open = true;
   });
-</script></body></html>
+</script>
+<dialog class="jacket-lightbox" aria-label="Enlarged jacket image">
+  <form method="dialog"><button autofocus>Close</button></form>
+  <img alt="">
+</dialog>
+<script>
+  const jacketLightbox = document.querySelector('.jacket-lightbox');
+  if (typeof jacketLightbox.showModal === 'function') {
+    const enlargedJacket = jacketLightbox.querySelector('img');
+    for (const link of document.querySelectorAll('.jacket-image-link')) {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        enlargedJacket.src = link.href;
+        enlargedJacket.alt = link.querySelector('img').alt;
+        jacketLightbox.showModal();
+      });
+    }
+    jacketLightbox.addEventListener('click', event => {
+      if (event.target === jacketLightbox) jacketLightbox.close();
+    });
+  }
+</script>
+</body></html>
