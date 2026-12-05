@@ -58,11 +58,23 @@ footer .signature{color:var(--gold)}
   const inlinePicker = document.querySelector('.campaign-switch');
   const floatingPicker = document.querySelector('.campaign-float');
 
+  let previousScroll = window.scrollY;
+  let openedOnScroll = false;
+
   function updatePicker() {
+    const scroll = window.scrollY;
+    const scrollingDown = scroll > previousScroll;
+    previousScroll = scroll;
+
     const bounds = inlinePicker.getBoundingClientRect();
     const inlineVisible = bounds.top < window.innerHeight && bounds.bottom > 0;
-    floatingPicker.hidden = window.scrollY < 320 || inlineVisible;
-    if (floatingPicker.hidden) floatingPicker.open = false;
+    floatingPicker.hidden = scroll <= 0 || inlineVisible;
+    if (floatingPicker.hidden) {
+      floatingPicker.open = false;
+    } else if (scrollingDown && !openedOnScroll) {
+      floatingPicker.open = true;
+      openedOnScroll = true;
+    }
   }
 
   floatingPicker.addEventListener('click', event => {
