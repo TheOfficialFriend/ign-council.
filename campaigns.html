@@ -57,38 +57,60 @@ footer .signature{color:var(--gold)}
 (() => {
   const inlinePicker = document.querySelector('.campaign-switch');
   const floatingPicker = document.querySelector('.campaign-float');
+  const menuSummary = floatingPicker.querySelector('summary');
+  let idleTimer;
+  let dismissed = false;
 
-  let previousScroll = window.scrollY;
-  let openedOnScroll = false;
-
-  function updatePicker() {
-    const scroll = window.scrollY;
-    const scrollingDown = scroll > previousScroll;
-    previousScroll = scroll;
-
-    const bounds = inlinePicker.getBoundingClientRect();
-    const inlineVisible = bounds.top < window.innerHeight && bounds.bottom > 0;
-    floatingPicker.hidden = scroll <= 0 || inlineVisible;
-    if (floatingPicker.hidden) {
-      floatingPicker.open = false;
-    } else if (scrollingDown && !openedOnScroll) {
-      floatingPicker.open = true;
-      openedOnScroll = true;
-    }
+  function hidePicker() {
+    floatingPicker.hidden = true;
+    floatingPicker.open = false;
+    dismissed = false;
   }
 
+  function scheduleHide() {
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(() => {
+      if (!floatingPicker.matches(':hover') && !floatingPicker.querySelector(':focus-visible')) {
+        hidePicker();
+      }
+    }, 3000);
+  }
+
+  function inlineIsVisible() {
+    const bounds = inlinePicker.getBoundingClientRect();
+    return bounds.top < window.innerHeight && bounds.bottom > 0;
+  }
+
+  function showOnScroll() {
+    if (inlineIsVisible()) {
+      hidePicker();
+      return;
+    }
+
+    floatingPicker.hidden = false;
+    if (!dismissed) floatingPicker.open = true;
+    scheduleHide();
+  }
+
+  menuSummary.addEventListener('click', () => {
+    dismissed = floatingPicker.open;
+    scheduleHide();
+  });
   floatingPicker.addEventListener('click', event => {
-    if (event.target.closest('[data-campaign]')) floatingPicker.open = false;
+    if (event.target.closest('[data-campaign]')) hidePicker();
   });
   floatingPicker.addEventListener('keydown', event => {
     if (event.key === 'Escape' && floatingPicker.open) {
+      dismissed = true;
       floatingPicker.open = false;
-      floatingPicker.querySelector('summary').focus();
+      menuSummary.focus();
     }
   });
-  new IntersectionObserver(updatePicker).observe(inlinePicker);
-  window.addEventListener('scroll', updatePicker, { passive: true });
-  window.addEventListener('resize', updatePicker);
-  updatePicker();
+  floatingPicker.addEventListener('pointerleave', scheduleHide);
+  floatingPicker.addEventListener('focusout', scheduleHide);
+  new IntersectionObserver(() => {
+    if (inlineIsVisible()) hidePicker();
+  }).observe(inlinePicker);
+  window.addEventListener('scroll', showOnScroll, { passive: true });
 })();
 </script></body></html>
