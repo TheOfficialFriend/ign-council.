@@ -2,8 +2,8 @@
 .site-menu { position:relative; z-index:2; }
 .site-menu summary {
   display:flex; align-items:center; gap:.7rem; min-height:44px;
-  padding:.5rem .85rem; border:1px solid #a68645; border-radius:8px;
-  color:#f2c14e; font:700 1rem/1.25 system-ui,sans-serif; cursor:pointer; list-style:none;
+  padding:.5rem .85rem; border:1px solid #FFD21A; border-radius:8px;
+  color:#FFD21A; font:700 1rem/1.25 system-ui,sans-serif; cursor:pointer; list-style:none;
 }
 .site-menu summary::-webkit-details-marker { display:none; }
 .site-menu summary span::before { content:"+"; }
@@ -11,13 +11,13 @@
 .site-menu nav {
   position:absolute; inset-inline-end:0; top:calc(100% + .5rem);
   width:min(13rem,calc(100vw - 32px)); padding:.4rem;
-  border:1px solid #537668; border-radius:12px; background:#16382e;
-  box-shadow:0 10px 30px #091c1680;
+  border:1px solid #7889D1; border-radius:12px; background:#1C3295;
+  box-shadow:0 10px 30px #080F4580;
 }
 .site-menu nav a {
   display:flex; align-items:center; min-height:44px; padding:.45rem .75rem;
-  border-radius:6px; color:#fff4dc; text-decoration:none; font:650 1rem/1.25 system-ui,sans-serif;
+  border-radius:6px; color:#FFF5E3; text-decoration:none; font:650 1rem/1.25 system-ui,sans-serif;
 }
-.site-menu nav a:is(:hover,[aria-current="page"]) { background:#294c3d; color:#f2c14e; }
+.site-menu nav a:is(:hover,[aria-current="page"]) { background:#2D46A8; color:#FFD21A; }
 
-.site-menu :is(summary,a):focus-visible { outline:2px solid #f2c14e; outline-offset:3px; }
+.site-menu :is(summary,a):focus-visible { outline:2px solid #FFD21A; outline-offset:3px; }

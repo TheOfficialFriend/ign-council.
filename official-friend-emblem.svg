@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1280">
-  <circle cx="640" cy="640" r="640" fill="#000"/>
-  <circle cx="640" cy="640" r="570" fill="none" stroke="#FFC51F" stroke-width="25"/>
-  <g transform="translate(14 23)" fill="#F50910">
+  <circle cx="640" cy="640" r="640" fill="#FFD21A"/>
+  <g transform="translate(14 23)" fill="#DE2837">
     <circle cx="626" cy="203" r="33"/>
     <path d="M607 224h39v15c28 7 47 22 52 41h-15v18H571v-18h-16c6-19 26-34 52-41zM570 314h113l102 78-10 24 89 29v25l-115-24H503l-114 24v-25l89-29-10-24zM421 488l82-16 33 330h-37zM750 472l82 16-77 314h-38zM478 824h297v42h-38v60h-84l-4 52h-45l-4-52h-83v-60h-39zm57 42v35h65v-35zm119 0v35h65v-35z" fill-rule="evenodd"/>
     <circle cx="627" cy="1003" r="36"/>
   </g>
-  <path d="M542 499h197l-31 310H574z" fill="#FFF4D8"/>
-  <path d="M640 573c12 45 50 101 50 139 0 33-22 57-48 57s-48-24-48-57c0-37 34-88 46-139z" fill="#FFBE16"/>
+  <path d="M542 499h197l-31 310H574z" fill="#FFF5E3"/>
+  <path d="M640 573c12 45 50 101 50 139 0 33-22 57-48 57s-48-24-48-57c0-37 34-88 46-139z" fill="#E9A525"/>
 </svg>
