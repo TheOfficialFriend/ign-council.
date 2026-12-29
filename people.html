@@ -11,6 +11,18 @@
 <link rel="stylesheet" href="official-friend-editorial.css">
 <style>
   .people-main { display:grid; gap:clamp(20px,4vw,36px); }
+.people-main .london-display {
+  --display-shadow: #9f2b1f;
+  color: #ffe19a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -.035em;
+  text-transform: uppercase;
+  display: inline-block;
+  white-space: nowrap;
+  text-shadow: -.035em .035em var(--display-shadow), -.075em .075em var(--display-shadow);
+}
   .people-intro { display:grid; gap:16px; }
   .people-intro p { margin:0; font-size:clamp(1.05rem,3vw,1.25rem); color:#d9e4dc; }
   .people-intro .london-photo { min-height:clamp(125px,28vw,235px); border-radius:14px; overflow:hidden; }
@@ -40,7 +52,7 @@
     </nav>
   </details></header>
 <main class="people-main">
-  <h1 class="page-title">This is our <em style="color:#FF654F;font-style:italic">London</em></h1>
+  <h1 class="page-title">This is our <span class="london-display">London</span></h1>
   <section id="how" class="people-intro" aria-label="Our London community">
     <p id="london-story">We’re neighbours, shopkeepers and makers who help Londoners bring ideas to life.</p>
     <figure class="london-photo">
