@@ -139,7 +139,11 @@ footer .signature{color:var(--gold)}
 
 /* Private beta product gallery */
 .studio-hero .actions{justify-content:center;margin-top:22px}
-.studio-hero .beta-note{max-width:60ch;margin:12px auto 0;color:#d9e4dc;font-size:.86rem}
+.studio-hero .beta-note{max-width:60ch;margin:12px auto 0;color:#d9e4dc;font-size:.86rem;display:flex;align-items:center;justify-content:center;gap:8px}
+.studio-hero .beta-note::before{content:"";width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#f2c14e;box-shadow:0 0 0 3px rgba(242,193,78,.15)}
+@keyframes beta-note-glow{0%,100%{color:#d9e4dc;text-shadow:none}50%{color:#ffe09a;text-shadow:0 0 11px rgba(242,193,78,.36)}}
+@keyframes beta-status-pulse{0%,100%{box-shadow:0 0 0 3px rgba(242,193,78,.15)}50%{box-shadow:0 0 0 7px rgba(242,193,78,.04),0 0 12px rgba(242,193,78,.45)}}
+@media(prefers-reduced-motion:no-preference){.studio-hero .beta-note{animation:beta-note-glow 2s ease-in-out 2}.studio-hero .beta-note::before{animation:beta-status-pulse 2s ease-in-out 2}}
 .studio-vision{margin-top:24px;padding:0}
 .studio-vision>summary{position:relative;display:block;padding:clamp(22px,4vw,44px) 52px;text-align:center;min-height:68px}
 .studio-vision>summary h2{margin:0 auto;max-width:24ch;color:#fff4dc;text-wrap:balance;font:600 clamp(2rem,4.6vw,4.1rem)/1.08 Newsreader,Georgia,serif;letter-spacing:-.035em}
