@@ -15,6 +15,11 @@
 @media(max-width:740px){.wrap{width:calc(100% - 32px)}.site-header{padding:18px 0}.brand{font-size:clamp(.65rem,3vw,.87rem);letter-spacing:.09em;gap:8px}.brand img{width:38px;height:38px}.hero{padding:38px 0 35px}.film,.jacket,.ambassador{grid-template-columns:1fr}.film{text-align:center}.film-copy p:not(.eyebrow){margin-inline:auto}.cafe-story{margin-top:22px}.film h2{margin-top:10px}.portrait img{aspect-ratio:3/4}.duo{gap:10px}.portrait figcaption{min-height:0;padding:14px}.portrait h3{font-size:clamp(1.1rem,4.5vw,1.6rem)}.portrait .eyebrow{font-size:.62rem}.portrait figcaption p:last-child{font-size:clamp(.99rem,4vw,1.28rem)}.jacket .products{grid-row:1}.ideas{grid-template-columns:1fr}.ambassador .actions,.jacket .actions{justify-content:flex-start}footer{flex-direction:column}}
 @media(max-width:420px){.hero h1{font-size:clamp(2.7rem,11vw,3.3rem)}.actions{align-items:stretch;flex-direction:column}.btn{width:100%;max-width:350px;margin-inline:auto}.site-menu summary{padding-inline:.65rem}.jacket .actions,.ambassador .actions{align-items:stretch}.duo{grid-template-columns:1fr}.portrait img{aspect-ratio:4/4.3}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Progressive discovery: compact previews, full details on demand. */
+.discover{margin-block:clamp(30px,5vw,54px) 28px;display:grid;gap:12px}.discover-heading{font-size:clamp(1.55rem,3vw,2.35rem);margin-bottom:8px}.discovery-card{border:1px solid #47675a;border-radius:17px;background:#14352b;overflow:hidden;scroll-margin-top:18px}.discovery-card>summary{display:grid;grid-template-columns:86px minmax(0,1fr) 42px;align-items:center;gap:20px;padding:13px 20px 13px 13px;min-height:108px;cursor:pointer;list-style:none}.discovery-card>summary::-webkit-details-marker{display:none}.discovery-card>summary h2{font-size:clamp(1.35rem,3.15vw,2.15rem);line-height:1.12;text-wrap:pretty}.discovery-card>summary:hover{background:#24473a}.discovery-card>summary:focus-visible{outline:3px solid #f2c14e;outline-offset:-4px;border-radius:16px}.discovery-thumb{width:86px;height:82px;border-radius:11px;overflow:hidden;display:flex;background:#254b3d;align-items:center;justify-content:center}.discovery-thumb img{height:100%;width:100%;object-fit:cover}.discovery-thumb.double img{width:50%;object-position:center 25%}.discovery-thumb.product-thumb{background:#fff}.discovery-thumb.product-thumb img{object-fit:contain}.discovery-thumb.symbol{color:#f6d78e;background:#284a37;font:600 2.45rem/1 var(--serif);border:1px solid #52674a}.lab-symbol{font:400 2rem/1 system-ui}.discovery-toggle{display:grid;place-items:center;width:40px;height:40px;border:1px solid #779180;border-radius:50%;font-size:1.4rem;font-weight:500;color:#f2d493;justify-self:end}.discovery-toggle::before{content:"+"}.discovery-card[open]>.discovery-toggle::before,.discovery-card[open]>summary .discovery-toggle::before{content:"−"}.discovery-card[open]>summary{border-bottom:1px solid #49695d}.discovery-body{padding:clamp(14px,3vw,24px)}.cream-card{background:#f0e7d1;color:#102e26;border-color:#d7cdb7}.cream-card .discovery-toggle{color:#123b2d;border-color:#849b87}.cream-card>summary:hover{background:#e7dcc3}.cream-card[open]>summary{border-color:#cfc2a6}.gold-card{border-color:#827345;background:#233c2e}.gold-card>summary:hover{background:#2d4935}.discovery-body .discovered{width:100%;padding:0;margin:0;border:0;background:none;border-radius:0}.discovery-body .characters{padding:0;text-align:left}.discovery-body .characters>p:first-child{margin:0;color:var(--muted)}.discovery-body .duo{margin-top:15px}.discovery-body .characters .fine{text-align:center}.discovery-body .jacket{gap:24px}.discovery-body .ambassador{display:block}.discovery-body .ambassador p:not(.fine){max-width:65ch}.discovery-body .innovation{text-align:left}.discovery-body .innovation p{margin-inline:0}.discovery-body .innovation .ideas{margin:18px 0}.discovery-body .innovation .fine{margin-top:12px}.discovery-body .characters .portrait img{aspect-ratio:4/4.3}
+@media(max-width:740px){.discovery-card>summary{grid-template-columns:64px minmax(0,1fr) 34px;gap:12px;padding:11px;min-height:86px}.discovery-thumb{width:64px;height:64px}.discovery-toggle{width:32px;height:32px;font-size:1.2rem}.discovery-thumb.symbol{font-size:1.9rem}.lab-symbol{font-size:1.6rem}.discovery-card>summary h2{font-size:clamp(1.18rem,4.7vw,1.6rem)}.discovery-body .jacket .products{grid-row:1}.discovery-body .characters .duo{grid-template-columns:repeat(2,minmax(0,1fr))}.discovery-body .characters .portrait img{aspect-ratio:3/4}}
+@media(max-width:380px){.discovery-card>summary{grid-template-columns:52px minmax(0,1fr) 29px;gap:9px}.discovery-thumb{width:52px;height:54px}.discovery-toggle{width:29px;height:29px}.discovery-card>summary h2{font-size:1.15rem}.discovery-body .characters .duo{grid-template-columns:1fr}}
 </style></head>
 <body>
 <header class="wrap site-header"><a class="brand" data-referral-link href="/"><img src="official-friend-lantern-illustrated.webp" alt="" style="border-radius:50%;aspect-ratio:1;object-fit:cover">OFFICIAL FRIEND</a><details class="site-menu"><summary>Menu <span aria-hidden="true"></span></summary><nav aria-label="Main navigation">
@@ -38,25 +43,27 @@
 <figure class="cafe-story"><img src="official-friend-beige-cafe-story.png" width="2172" height="724" alt="Three campaign illustrations showing strangers meeting in a café, revealing the friendship jacket and sharing a conversation"><figcaption>AI-generated campaign artwork.</figcaption></figure></div>
 <div class="video-fit"><iframe src="https://www.youtube-nocookie.com/embed/9WAMnMacJuU" title="Official Friend Experiment 001 campaign film" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><div class="video-links"><a href="https://youtube.com/shorts/9WAMnMacJuU?feature=share">Watch on YouTube ↗</a><span>·</span><a href="experiment-001-campaign.mp4">Original café film ↗</a></div><p class="fine" style="text-align:center">AI-generated campaign film.</p></div>
 </section>
-<section class="characters wrap" id="explore-experiment-001" aria-labelledby="characters-heading">
-<h2 id="characters-heading">Marketing Genius <em style="color:#ffda87">or Evil Scientist?</em></h2><p>An unusually friendly plan for world domination.</p>
+<section class="discover wrap" aria-labelledby="discover-heading"><h2 id="discover-heading" class="discover-heading">Discover the experiment</h2>
+<details class="discovery-card " id="explore-experiment-001" name="discover"><summary><span class="discovery-thumb double" aria-hidden="true"><img src="talsa-chess.webp" alt="" loading="lazy"><img src="evil-scientist-desk.webp" alt="" loading="lazy"></span><h2>Marketing Genius or Evil Scientist?</h2><span class="discovery-toggle" aria-hidden="true"></span></summary><div class="discovery-body"><div class="characters discovered">
+<p>An unusually friendly plan for world domination.</p>
 <div class="duo">
 <figure class="portrait"><img src="talsa-chess.webp" width="864" height="1152" alt="Talsa in a burgundy Official Friend jacket at a chessboard" loading="lazy"><figcaption><p class="eyebrow">The strategist</p><h3>The Marketing Genius</h3><p>She doesn't play the game.<br><em>She changes the rules.</em></p></figcaption></figure>
 <figure class="portrait scientist"><img src="evil-scientist-desk.webp" width="1152" height="1536" alt="The masked Evil Scientist at his desk with flags and a newspaper" loading="lazy"><figcaption><p class="eyebrow">The experimenter</p><h3>The Evil Scientist</h3><p>He's plotting world domination.<br><em>Through friendship, obviously.</em></p></figcaption></figure>
 </div><p class="fine">AI-generated campaign portraits.</p>
-</section>
-<section id="jacket" class="jacket wrap" aria-labelledby="jacket-heading">
-<div><h2 id="jacket-heading">Can a jacket turn strangers into friends?</h2><p>A playful invitation to say hello. We're exploring whether a simple conversation starter can make it easier to meet people in the real world.</p><div class="actions"><a class="btn primary" href="store.html#jacket-details" data-referral-link>Explore the jackets <span aria-hidden="true">→</span></a></div></div>
+</div></div></details>
+<details class="discovery-card cream-card" id="jacket" name="discover"><summary><span class="discovery-thumb product-thumb" aria-hidden="true"><img src="official-friend-beige-back.jpg" alt="" loading="lazy"></span><h2>Can a jacket turn strangers into friends?</h2><span class="discovery-toggle" aria-hidden="true"></span></summary><div class="discovery-body"><div class="jacket discovered">
+<div><p>A playful invitation to say hello. We're exploring whether a simple conversation starter can make it easier to meet people in the real world.</p><div class="actions"><a class="btn primary" href="store.html#jacket-details" data-referral-link>Explore the jackets <span aria-hidden="true">→</span></a></div></div>
 <div class="products"><figure><img src="official-friend-beige-front.jpg" width="1000" height="1000" alt="Beige Official Friend track jacket, front view" loading="lazy"><figcaption>Front</figcaption></figure><figure><img src="official-friend-beige-back.jpg" width="1000" height="1000" alt="Back of beige Official Friend track jacket with green swifts and friendship QR design" loading="lazy"><figcaption>Back</figcaption></figure></div>
-</section>
-<section class="ambassador wrap" aria-labelledby="ambassador-heading">
-<div><p class="eyebrow">Proposed ambassador programme</p><h2 id="ambassador-heading">Friendship pays.</h2></div>
+</div></div></details>
+<details class="discovery-card gold-card" id="ambassador" name="discover"><summary><span class="discovery-thumb symbol" aria-hidden="true">£</span><h2>Friendship pays.</h2><span class="discovery-toggle" aria-hidden="true"></span></summary><div class="discovery-body"><div class="ambassador discovered">
+
 <div><p>Interested in sharing the jacket and introducing people to Official Friend? Register your interest in our proposed referral programme.</p><div class="actions"><a href="mailto:officialfriend@duck.com?subject=Official%20Friend%20ambassador%20interest" class="btn primary">Register interest <span aria-hidden="true">→</span></a></div><p class="fine">Reward calculation, eligibility and programme terms are still to be confirmed. Registering interest does not guarantee participation or earnings.</p></div>
-</section>
-<section class="innovation wrap" id="innovation" aria-labelledby="innovation-heading">
-<p class="eyebrow">The Innovation Lab</p><h2 id="innovation-heading">What shall we build next?</h2><p>Help shape future projects around community and human connection.</p>
+</div></div></details>
+<details class="discovery-card " id="innovation" name="discover"><summary><span class="discovery-thumb symbol" aria-hidden="true"><span class="lab-symbol">✳</span></span><h2>What shall we build next?</h2><span class="discovery-toggle" aria-hidden="true"></span></summary><div class="discovery-body"><div class="innovation discovered">
+<p>Help shape future projects around community and human connection.</p>
 <div class="ideas"><article class="idea"><h3>Vegan Meetup app</h3><p>Meet people over a plant-based meal.</p></article><article class="idea"><h3>Chess Dating app</h3><p>Connect with people through chess.</p></article><article class="idea"><h3>Your idea</h3><p>Tell us what London is missing.</p></article></div>
 <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfltLNjs_zfvTspbcXi3rhtjVP68V2a4AfzMH1Mbvk0vVTfIw/viewform?usp=header">Vote on what we build ↗</a><p class="fine">Proposed projects, not promised releases. Responses help inform our priorities.</p>
+</div></div></details>
 </section>
 <section class="more wrap" aria-label="Explore other campaigns"><strong>More from Official Friend</strong><nav><a href="unseen-economy.html" data-referral-link>The Unseen Economy →</a><a href="studio.html" data-referral-link>Official Friend Studio →</a></nav></section>
 </main>
@@ -73,4 +80,14 @@
   followOldCampaignLink();
 })();
 </script>
-</body></html>
+<script>
+(() => {
+  function revealDiscovery(hash) {
+    const panel = hash && document.getElementById(hash.slice(1));
+    if (panel instanceof HTMLDetailsElement && panel.classList.contains('discovery-card')) panel.open = true;
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(link => link.addEventListener('click', () => revealDiscovery(link.hash)));
+  window.addEventListener('hashchange', () => revealDiscovery(location.hash));
+  revealDiscovery(location.hash);
+})();
+</script></body></html>
