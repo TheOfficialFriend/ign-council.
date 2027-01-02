@@ -25,9 +25,12 @@ footer{border-top:1px solid var(--line);padding:28px 0 36px;display:flex;justify
 @media(max-width:430px){.hero h1{font-size:clamp(2.5rem,10.7vw,3.25rem)}.actions{flex-direction:column;align-items:stretch}.btn{width:100%;max-width:350px;margin-inline:auto}.showcase{padding-inline:12px}.device figcaption{font-size:.78rem}.site-menu summary{padding-inline:.65rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="official-friend-brand.css?v=1">
 </head>
-<body>
-<header class="wrap site-header"><a class="brand" data-referral-link href="/"><img src="official-friend-lantern-illustrated.webp" alt="" style="border-radius:50%;aspect-ratio:1;object-fit:cover">OFFICIAL FRIEND</a><details class="site-menu"><summary>Menu <span aria-hidden="true"></span></summary><nav aria-label="Main navigation">
+<body class="of-page" data-of-page="studio">
+<header class="of-header"><a class="of-brand" data-referral-link href="/"><img src="official-friend-lantern-illustrated.webp" width="50" height="50" alt="">OFFICIAL FRIEND</a><details class="site-menu">
+    <summary>Menu <span aria-hidden="true"></span></summary>
+    <nav aria-label="Main navigation">
       <a data-referral-link href="/">Home · About us</a>
       <a data-referral-link href="studio.html" aria-current="page">Official Friend Studio</a>
       <a data-referral-link href="campaigns.html">Campaigns</a>
@@ -35,7 +38,8 @@ footer{border-top:1px solid var(--line);padding:28px 0 36px;display:flex;justify
       <a data-referral-link href="people.html">People</a>
       <a href="solutions.html">Solutions</a>
       <a href="contact.html">Contact</a>
-    </nav></details></header>
+    </nav>
+  </details></header>
 <main>
 <section class="hero wrap" aria-labelledby="studio-heading">
 <p class="status">Official Friend Studio · Private beta</p>
@@ -71,9 +75,6 @@ footer{border-top:1px solid var(--line);padding:28px 0 36px;display:flex;justify
 <div class="actions"><a class="btn primary" href="https://official-friend-studio.ai.studio/">Open Official Friend Studio <span aria-hidden="true">↗</span></a><a class="btn secondary" href="https://docs.google.com/forms/d/e/1FAIpQLSfjSzc-cpC8aM8hYaWXc6lM0PsDfNqp5h3QscF-dcwhdqGAzw/viewform">Ask for a place <span aria-hidden="true">→</span></a></div>
 </section>
 </main>
-<footer class="wrap">
-<div><strong>Official Friend · London</strong><p class="signature">Brought to you by the power of friendship.</p><p>© 2027 Official Friend</p></div>
-<nav aria-label="More from Official Friend"><a href="/" data-referral-link>Home</a><a href="campaigns.html" data-referral-link>Campaigns</a><a href="solutions.html">Solutions</a><a href="contact.html" data-referral-link>Contact</a></nav>
-</footer>
+<footer class="of-footer"><div class="of-footer-brand"><img src="official-friend-lantern-illustrated.webp" width="34" height="34" alt="" loading="lazy"><span>The Official Friend &copy; 2027</span></div><p class="of-footer-tagline">Brought to you by the power of friendship.</p><nav aria-label="Studio policies"><a href="studio-privacy.html">Studio Privacy Policy</a><a href="studio-terms.html">Studio Terms of Service</a></nav></footer>
 <script>const referral=new URLSearchParams(location.search).get('ref');if(referral){for(const link of document.querySelectorAll('[data-referral-link],a[href*="store.html"]')){const destination=new URL(link.href);destination.searchParams.set('ref',referral);link.href=destination.href;}}</script>
 </body></html>
