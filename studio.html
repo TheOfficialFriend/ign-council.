@@ -144,27 +144,41 @@ footer .signature{color:var(--gold)}
 @keyframes beta-note-glow{0%,100%{color:#d9e4dc;text-shadow:none}50%{color:#ffe09a;text-shadow:0 0 11px rgba(242,193,78,.36)}}
 @keyframes beta-status-pulse{0%,100%{box-shadow:0 0 0 3px rgba(242,193,78,.15)}50%{box-shadow:0 0 0 7px rgba(242,193,78,.04),0 0 12px rgba(242,193,78,.45)}}
 @media(prefers-reduced-motion:no-preference){.studio-hero .beta-note{animation:beta-note-glow 2s ease-in-out 2}.studio-hero .beta-note::before{animation:beta-status-pulse 2s ease-in-out 2}}
-.studio-vision{margin-top:24px;padding:0}
-.studio-vision>summary{position:relative;display:block;padding:clamp(22px,4vw,44px) 52px;text-align:center;min-height:68px}
-.studio-vision>summary h2{margin:0 auto;max-width:24ch;color:#fff4dc;text-wrap:balance;font:600 clamp(2rem,4.6vw,4.1rem)/1.08 Newsreader,Georgia,serif;letter-spacing:-.035em}
-.studio-vision>summary::after{position:absolute;top:50%;right:22px;transform:translateY(-50%)}
-.studio-vision .studio-vision-body{padding:0 clamp(16px,3vw,32px) clamp(24px,4vw,40px)}
-.studio-vision .studio-intro{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:clamp(24px,4vw,48px);align-items:start}
-.studio-gallery{min-width:0;display:grid;gap:12px}
-.studio-gallery-controls:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:.65rem}
-.studio-gallery-controls button{min-height:44px;padding:.45rem .7rem;border:1px solid #93ad9d;border-radius:8px;background:#0f2a22;color:#fff4dc;font:inherit;cursor:pointer}
-.studio-gallery-controls button:disabled{opacity:.5;cursor:default}
-.studio-track:focus-visible,.studio-gallery-controls button:focus-visible{outline:3px solid #f2c14e;outline-offset:4px}
-.studio-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-color:#eac063 #0f2a22;border-radius:12px;min-width:0}
-.studio-shot{margin:0;min-width:0;flex:0 0 100%;scroll-snap-align:start}
-.studio-shot a{display:block;border:1px solid #537668;border-radius:12px;overflow:hidden;background:#f7f4eb}
-.studio-shot img{display:block;width:100%;height:auto;aspect-ratio:2.2;object-fit:contain}
-.studio-shot figcaption{margin-top:8px;color:#d9e4dc;font-size:.82rem;text-align:left}
-.studio-vision .ideas{margin-top:28px}
-.studio-vision .note{max-width:none;margin-top:20px}
-.studio-vision .read-more summary{font-size:clamp(1.2rem,2vw,1.55rem)}
-.studio-vision .beta-link{display:inline-flex;margin-top:14px;align-items:center;gap:8px;color:#f2c14e;text-decoration:underline;font-weight:700}
-@media(max-width:760px){.studio-vision .studio-intro{grid-template-columns:1fr}.studio-vision>summary{padding-inline:42px}.studio-vision .ideas{grid-template-columns:1fr}.studio-vision>summary::after{right:14px}}
+#studio .studio-hero::before{display:block}
+#studio .studio-hero{background:radial-gradient(ellipse at 50% 0%,#433325,transparent 66%),#0b211d}
+#studio .studio-hero h1{max-width:17ch;margin:auto;font:900 clamp(1.85rem,7.5vw,4.4rem)/1.04 Georgia,serif;color:#ffe1a0;letter-spacing:-.035em;text-wrap:balance}
+#studio .studio-hero .beta-note{color:#efd399;text-wrap:balance}
+.studio-preview{margin:22px auto 0;padding:clamp(14px,3vw,32px);border:1px solid #38584c;border-radius:18px;background:#14332b;text-align:center}
+#studio .studio-preview h2,#studio .studio-purpose h2{margin:0;color:#fff3d9;font:600 clamp(1.45rem,3vw,2.15rem)/1.15 Newsreader,Georgia,serif;letter-spacing:-.025em;text-wrap:balance}
+.studio-gallery{max-width:840px;margin:auto}
+.studio-gallery-controls:not([hidden]){display:flex;justify-content:center;align-items:center;gap:clamp(8px,2vw,22px);margin:16px auto;color:#dce6dd;font-size:.9rem;font-variant-numeric:tabular-nums}
+.studio-gallery-controls button{min-height:44px;padding:8px 16px;border-radius:24px;border:1px solid #987d45;color:#ffdb90;background:#223c30;font:600 .875rem system-ui}
+.studio-gallery-controls button:disabled{opacity:.6;cursor:default}
+.studio-gallery-controls button:enabled:hover{background:#354c36}
+#studio :is(a,button,.studio-track):focus-visible{outline:3px solid #ffdb90;outline-offset:3px}
+.studio-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:13px;background:#0a211c;border:1px solid #3a594f}
+.studio-track::-webkit-scrollbar{display:none}
+.studio-shot{margin:0;flex:0 0 100%;min-width:0;scroll-snap-align:start;display:flex;flex-direction:column}
+.studio-shot a{display:flex;align-items:center;justify-content:center;height:clamp(180px,63vw,375px);padding:clamp(8px,2vw,18px);background:radial-gradient(ellipse,#35432d,transparent 72%);cursor:zoom-in}
+#studio .studio-shot a:focus-visible{outline-offset:-4px}
+.studio-shot img{width:100%;height:100%;object-fit:contain}
+.studio-panel{position:relative;overflow:hidden;aspect-ratio:1.37;max-width:100%;width:min(100%,80vw,460px);height:auto;flex:none;border-radius:9px;background:#faf7ef}
+
+.studio-panel img{position:absolute;width:131%;max-width:none;height:auto;left:-28%;top:-20%}
+.studio-shot figcaption{flex:1;display:grid;align-items:center;margin:0;padding:12px 16px;border-top:1px solid #365549;font:400 .9rem/1.45 system-ui;color:#e1ebe2;text-wrap:balance}
+.studio-gallery .beta-link{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:46px;margin:18px auto 0;padding:10px 20px;border-radius:30px;background:#ffdc91;color:#10271f;text-decoration:none;font:700 .94rem/1.35 system-ui}
+.studio-gallery .beta-link:hover{background:#ffecc0}
+.studio-purpose{margin-block:clamp(28px,4vw,42px)}
+#studio .studio-purpose h2{color:#ffda8a}
+.studio-purpose>p{margin:10px 0 20px;max-width:72ch;color:#e0eae3;line-height:1.55}
+.studio-pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.studio-pillars article{padding:19px;border:1px solid #38584c;border-left:4px solid #efc876;border-radius:12px;background:#14332b}
+.studio-pillars h3{margin:0 0 8px;color:#fff6e9;font:650 1rem/1.35 system-ui}
+.studio-pillars h3 span{color:#ffd989}
+.studio-pillars p{margin:0;color:#d6e2da;font:400 .94rem/1.5 system-ui}
+.studio-invite{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 16px;text-align:center;border-block:1px solid #806e42;padding:12px 14px;background:linear-gradient(100deg,#393a22,#1b3329);color:#ffe1a1}
+.studio-invite a{display:inline-flex;align-items:center;min-height:44px;color:#fff3da;font-weight:700;text-underline-offset:4px}
+@media(max-width:760px){.studio-pillars{grid-template-columns:1fr;gap:10px}.studio-pillars article{padding:15px}.studio-gallery-controls button{padding-inline:10px}.studio-shot figcaption{font-size:.84rem;padding:11px}.studio-preview{margin-top:18px}}
 </style><link rel="stylesheet" href="campaign-intros.css"></head><body><header class="wrap site-header"><a class="brand" data-referral-link href="/"><img src="official-friend-lantern-illustrated.webp" alt="" style="border-radius:50%;aspect-ratio:1;object-fit:cover">OFFICIAL FRIEND</a><details class="site-menu"><summary>Menu <span aria-hidden="true"></span></summary><nav aria-label="Main navigation">
       <a data-referral-link href="/">Home · About us</a>
       <a data-referral-link href="studio.html" aria-current="page">Official Friend Studio</a>
@@ -173,20 +187,34 @@ footer .signature{color:var(--gold)}
       <a data-referral-link href="people.html">People</a>
       <a href="solutions.html">Solutions</a>
       <a href="contact.html">Contact</a>
-    </nav></details></header><main><article class="campaign-slide" id="studio" aria-label="Official Friend Studio"><section class="wrap hero studio-hero"><p class="eyebrow">Official Friend · Private beta</p><h1 class="display-title">Official Friend Studio</h1><p class="subtitle">Create once. Publish everywhere. For free.</p><div class="actions"><a class="btn primary" href="https://official-friend-studio.ai.studio/">Open Official Friend Studio <span aria-hidden="true">↗</span></a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfjSzc-cpC8aM8hYaWXc6lM0PsDfNqp5h3QscF-dcwhdqGAzw/viewform">Ask for a place <span aria-hidden="true">→</span></a></div><p class="beta-note">Currently available to invited accounts only.</p></section><div class="wrap"><details class="campaign-discovery studio-vision"><summary><h2>Digital independence for everyone.</h2></summary><div class="campaign-discovery-body studio-vision-body"><section><div class="studio-intro"><div class="studio-gallery" aria-label="Official Friend Studio screenshots">
+    </nav></details></header><main><article class="campaign-slide" id="studio" aria-label="Official Friend Studio"><section class="wrap hero studio-hero"><p class="eyebrow">Official Friend · Private beta</p><h1 class="display-title">Official Friend Studio</h1><p class="subtitle">Create once. Publish everywhere. For free.</p><div class="actions"><a class="btn primary" href="https://official-friend-studio.ai.studio/">Open Official Friend Studio <span aria-hidden="true">↗</span></a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfjSzc-cpC8aM8hYaWXc6lM0PsDfNqp5h3QscF-dcwhdqGAzw/viewform">Ask for a place <span aria-hidden="true">→</span></a></div><p class="beta-note">Currently available to invited accounts only.</p></section><section class="wrap studio-preview" aria-labelledby="preview-heading">
+<h2 id="preview-heading">Digital independence for everyone.</h2>
+<div class="studio-gallery" aria-label="Official Friend Studio screenshots">
 <div class="studio-gallery-controls" role="group" aria-label="Screenshot navigation" hidden>
 <button type="button" data-studio-step="-1" aria-controls="studio-track">‹ Previous</button>
 <span class="studio-slide-count" aria-live="polite" aria-atomic="true">1 / 4</span>
 <button type="button" data-studio-step="1" aria-controls="studio-track">Next ›</button>
 </div>
 <div class="studio-track" id="studio-track" tabindex="0" role="region" aria-label="Studio screenshots carousel; swipe or use arrow keys to browse">
-<figure class="studio-shot"><a href="studio-social-accounts.webp" target="_blank" rel="noopener"><img src="studio-social-accounts.webp" alt="Official Friend Studio Social accounts screen with YouTube private video uploads and Instagram, Facebook, TikTok, LinkedIn, X and Threads listed as coming soon" width="1180" height="832" loading="lazy"></a><figcaption>Connect your social accounts. YouTube private uploads are in beta; more publishing channels are coming soon.</figcaption></figure>
+<figure class="studio-shot"><a href="studio-social-accounts.webp" target="_blank" rel="noopener"><span class="studio-panel"><img src="studio-social-accounts.webp" alt="Official Friend Studio Social accounts screen with YouTube private video uploads and Instagram, Facebook, TikTok, LinkedIn, X and Threads listed as coming soon" width="1180" height="832" loading="eager"></span></a><figcaption>YouTube uploads are private during the beta. More channels are planned.</figcaption></figure>
 <figure class="studio-shot"><a href="studio-composer.jpg" target="_blank" rel="noopener"><img src="studio-composer.jpg" alt="Official Friend Studio post composer showing media upload and caption fields" width="950" height="470" loading="lazy"></a><figcaption>Create a post in the Studio workspace.</figcaption></figure>
 <figure class="studio-shot"><a href="studio-calendar.jpg" target="_blank" rel="noopener"><img src="studio-calendar.jpg" alt="Official Friend Studio editorial calendar showing month view and status filters" width="1400" height="560" loading="lazy"></a><figcaption>Plan publishing dates in the editorial calendar.</figcaption></figure>
-<figure class="studio-shot"><a href="studio-app-home.jpg" target="_blank" rel="noopener"><img src="studio-app-home.jpg" alt="Official Friend Studio public private-beta landing page showing the campaign planning preview" width="1257" height="531" loading="lazy"></a><figcaption>The public beta landing page and campaign preview.</figcaption></figure>
+<figure class="studio-shot"><a href="studio-app-home.jpg" target="_blank" rel="noopener"><img src="studio-app-home.jpg" alt="Official Friend Studio public private-beta landing page showing the campaign planning preview" width="1257" height="531" loading="lazy"></a><figcaption>Preview a campaign on the Studio welcome screen.</figcaption></figure>
 </div>
 <a class="beta-link" href="https://official-friend-studio.ai.studio/">Open Official Friend Studio <span aria-hidden="true">↗</span></a>
-</div><div><details class="read-more"><summary>Why build Studio?<span aria-hidden="true"></span></summary><div class="read-body"><p>Independent businesses and creators should not have to pay for multiple subscriptions simply to maintain an online presence. We want to explore a free publishing workspace where people can prepare content once and adapt it to multiple social platforms.</p></div></details><details class="read-more"><summary>How we plan to start<span aria-hidden="true"></span></summary><div class="read-body"><p>Our first milestone is to test publishing to three platforms with our own accounts, then invite local businesses to try it. Secure authorisation, platform approvals and sustainable operating costs must be addressed before public release.</p></div></details></div></div><div class="ideas"><article class="idea"><h3>Upload once</h3><details class="read-more"><summary>Explore idea<span aria-hidden="true"></span></summary><div class="read-body"><p>Prepare photographs, videos and captions in one workspace.</p></div></details></article><article class="idea"><h3>Publish with control</h3><details class="read-more"><summary>Explore idea<span aria-hidden="true"></span></summary><div class="read-body"><p>Review platform-specific posts, connect accounts securely and schedule approved content.</p></div></details></article><article class="idea"><h3>Free essentials</h3><details class="read-more"><summary>Explore idea<span aria-hidden="true"></span></summary><div class="read-body"><p>Explore a sustainable free core service with clear fair-use limits and user ownership of content.</p></div></details></article></div><p class="note">Studio is currently in private beta. If you’d use it, <a href="contact.html">tell us what you’d want it to do</a>.</p></section></div></details><hr class="experiment-divider"></div><section class="wrap campaign-switch" aria-label="Explore campaigns"><p class="display-title section-kicker">More from Official Friend</p><h2>Explore our other campaigns</h2><div class="campaign-tabs" role="group" aria-label="Choose a campaign"><a href="campaigns.html" data-referral-link><span><span class="campaign-number">01 ·</span> Marketing Genius</span><span class="campaign-description">Can a jacket turn strangers into friends?</span><span class="campaign-arrow" aria-hidden="true">→</span></a><a href="unseen-economy.html" data-referral-link><span><span class="campaign-number">02 ·</span> The Unseen Economy</span><span class="campaign-description">Who gets left behind as business goes digital?</span><span class="campaign-arrow" aria-hidden="true">→</span></a><a href="studio.html" data-referral-link aria-current="page"><span><span class="campaign-number">03 ·</span> Official Friend Studio</span><span class="campaign-description">Create once. Publish everywhere.</span><span class="campaign-arrow" aria-hidden="true">→</span></a></div></section></article><section class="section wrap more" aria-label="Other Official Friend initiatives"><article><p class="eyebrow muted">For businesses</p><h3>Digital support</h3><p>Helping independent businesses build and improve their digital presence.</p><a href="https://officialfriend.co.uk/solutions.html">Explore our solutions →</a></article></section></main><footer class="wrap"><p class="eyebrow">Official Friend · London</p><p class="signature">Brought to you by the power of friendship.</p><p class="fine">© 2026 Official Friend</p></footer><script>const referral=new URLSearchParams(location.search).get('ref');if(referral){for(const link of document.querySelectorAll('[data-referral-link],a[href*="store.html"]')){const destination=new URL(link.href);destination.searchParams.set('ref',referral);link.href=destination.href;}}</script><script>
+</div>
+</section>
+<section class="wrap studio-purpose" aria-labelledby="purpose-heading">
+<h2 id="purpose-heading">Why build Studio?</h2>
+<p>Small businesses and independent creators shouldn’t need several subscriptions to share their work. We’re building one place to prepare a post and adapt it for each channel.</p>
+<div class="studio-pillars">
+<article><h3><span>01 ·</span> Upload once</h3><p>Keep photos, videos and captions together so you can reuse them across posts.</p></article>
+<article><h3><span>02 ·</span> Publish with control</h3><p>Review each post and plan its place in your publishing calendar.</p></article>
+<article><h3><span>03 ·</span> Free essentials</h3><p>Our aim is to keep the core tools free, with clear limits on usage.</p></article>
+</div>
+</section>
+<aside class="wrap studio-invite"><span>Studio is in private beta.</span><a href="contact.html" data-referral-link>Tell us what you need →</a></aside>
+<section class="wrap campaign-switch" aria-label="Explore campaigns"><p class="display-title section-kicker">More from Official Friend</p><h2>Explore our other campaigns</h2><div class="campaign-tabs" role="group" aria-label="Choose a campaign"><a href="campaigns.html" data-referral-link><span><span class="campaign-number">01 ·</span> Marketing Genius</span><span class="campaign-description">Can a jacket turn strangers into friends?</span><span class="campaign-arrow" aria-hidden="true">→</span></a><a href="unseen-economy.html" data-referral-link><span><span class="campaign-number">02 ·</span> The Unseen Economy</span><span class="campaign-description">Who gets left behind as business goes digital?</span><span class="campaign-arrow" aria-hidden="true">→</span></a><a href="studio.html" data-referral-link aria-current="page"><span><span class="campaign-number">03 ·</span> Official Friend Studio</span><span class="campaign-description">Create once. Publish everywhere.</span><span class="campaign-arrow" aria-hidden="true">→</span></a></div></section></article><section class="section wrap more" aria-label="Other Official Friend initiatives"><article><p class="eyebrow muted">For businesses</p><h3>Digital support</h3><p>Helping independent businesses build and improve their digital presence.</p><a href="https://officialfriend.co.uk/solutions.html">Explore our solutions →</a></article></section></main><footer class="wrap"><p class="eyebrow">Official Friend · London</p><p class="signature">Brought to you by the power of friendship.</p><p class="fine">© 2026 Official Friend</p></footer><script>const referral=new URLSearchParams(location.search).get('ref');if(referral){for(const link of document.querySelectorAll('[data-referral-link],a[href*="store.html"]')){const destination=new URL(link.href);destination.searchParams.set('ref',referral);link.href=destination.href;}}</script><script>
 const galleryControls=document.querySelector('.studio-gallery-controls');
 const studioTrack=document.querySelector('.studio-track');
 if(galleryControls && studioTrack){
@@ -214,7 +242,7 @@ if(galleryControls && studioTrack){
   });
   studioTrack.addEventListener('scroll',updateControls,{passive:true});
   window.addEventListener('resize',updateControls);
-  studioTrack.closest('details')?.addEventListener('toggle',updateControls);
+
   galleryControls.hidden=false;
   updateControls();
 }
