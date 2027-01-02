@@ -1,0 +1,93 @@
+/* The three Official Friend campaign introductions and campaign directory. */
+.site-header.wrap,.campaign-slide>.wrap {
+  width:min(1072px,calc(100% - 2 * clamp(16px,5vw,24px)));
+}
+.site-header.wrap {padding-top:clamp(18px,3vw,28px)}
+.site-header .site-menu summary {min-height:44px;border-radius:12px}
+.campaign-slide>.hero {
+  margin-top:clamp(18px,3vw,30px);
+  padding:clamp(28px,4vw,52px) clamp(12px,3vw,36px);
+  border:1px solid #476253;border-radius:18px;
+  background:radial-gradient(ellipse at 12% 0%,#29271e,transparent 65%),linear-gradient(120deg,#111b18,#090e0d);
+}
+.campaign-slide>.hero::before {
+  background:repeating-linear-gradient(103deg,transparent 0 14px,#ffebbc 15px,transparent 16px);
+  opacity:.055;
+}
+.campaign-slide>.hero::after {
+  content:"";position:absolute;inset:0 0 auto;height:3px;
+  background:linear-gradient(90deg,#896438,#ffdb8b,#896438);
+}
+.campaign-slide>.hero .eyebrow {
+  margin:0 0 16px;font:700 clamp(.61rem,2.55vw,.78rem)/1.5 system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.115em;color:#e5c580;text-wrap:balance;
+}
+.campaign-slide>.hero h1 {
+  font:600 clamp(1.65rem,8.75vw,5.25rem)/1.04 Newsreader,Georgia,serif;
+  letter-spacing:-.04em;color:#fff6e3;text-wrap:balance;
+}
+.campaign-slide>.hero h1 em {color:#ff735f;font-style:italic}
+.campaign-slide>.hero .subtitle {
+  max-width:38ch;margin:18px auto 0;color:#fff4de;text-wrap:balance;
+  font:600 clamp(1.1rem,2.35vw,1.6rem)/1.3 Newsreader,Georgia,serif;
+}
+.campaign-slide>.hero .actions {align-items:center;justify-content:center;gap:14px;margin-top:22px}
+#experiment-001>.hero .actions {flex-direction:column}
+.hero .actions .btn {
+  max-width:100%;min-height:46px;padding:12px 20px;border-radius:11px;
+  font:650 .96rem/1.3 system-ui,sans-serif;
+  color:#fff7e5;background:#172822;border:1px solid #bdab7a;
+}
+.hero .actions .btn.primary {background:#ffdc91;color:#10271f;border-color:#ffdc91}
+.hero .actions .btn:is(:hover,:focus-visible) {background:#ffebba;color:#11251c}
+.hero .actions .jacket-note {
+  font:500 .85rem/1.45 system-ui,sans-serif;color:#dfcca3;
+  margin:-4px auto 2px;text-wrap:balance;
+}
+.campaign-slide>.campaign-switch {
+  margin-block:20px;padding:clamp(14px,2.5vw,26px);
+  border:1px solid #38584c;border-radius:16px;background:#14332b;
+}
+.campaign-switch .section-kicker {
+  font:700 .69rem/1.4 system-ui,sans-serif;letter-spacing:.14em;
+  text-transform:uppercase;color:#e5c580;text-shadow:none;margin:0 0 7px;
+}
+.campaign-switch h2 {
+  font:600 clamp(1.24rem,2.5vw,1.75rem)/1.15 Newsreader,Georgia,serif;
+  letter-spacing:-.015em;color:#fff5dd;margin:0 0 15px;
+}
+.campaign-switch .campaign-tabs {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.campaign-switch .campaign-tabs a {
+  display:grid;grid-template-columns:1fr auto;gap:4px 8px;align-content:center;
+  position:relative;text-align:left;min-width:0;padding:13px 14px;
+  background:#193b32;border:1px solid #49665b;border-radius:11px;
+  color:#fff8e8;font:650 .95rem/1.32 system-ui,sans-serif;
+  transition:background-color .18s,border-color .18s;
+}
+.campaign-tabs .campaign-number {color:#f3ce85;font-variant-numeric:tabular-nums}
+.campaign-tabs .campaign-description {grid-column:1;font:400 .84rem/1.4 system-ui,sans-serif;color:#d0dfd6;text-wrap:pretty}
+.campaign-tabs .campaign-arrow {grid-column:2;grid-row:1/3;align-self:center;color:#ffd989;font:500 1.28rem/1 system-ui}
+.campaign-switch .campaign-tabs a[aria-current="page"] {
+  box-shadow:inset 4px 0 #ffda8a;background:linear-gradient(110deg,#39462e,#1e3b31);border-color:#94865e;
+}
+.campaign-switch .campaign-tabs a:is(:hover,:active,:focus-visible) {background:#2b5144;border-color:#efc87a}
+.campaign-tabs a:focus-visible,.hero .actions a:focus-visible {outline:3px solid #ffda8a;outline-offset:3px}
+.campaign-slide>.wrap>.campaign-discovery {border-radius:16px;border-color:#38584c}
+.campaign-slide>.wrap>.campaign-discovery>summary {min-height:58px;padding:15px 18px}
+@media(max-width:920px){
+  .campaign-switch .campaign-tabs {grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .site-header .brand {font-size:clamp(.68rem,3.3vw,.875rem);letter-spacing:.1em;gap:8px}
+  .site-header .brand img {width:38px;height:38px}
+  .site-header .site-menu summary {padding:8px 11px;gap:7px;font-size:.94rem}
+  .campaign-slide>.hero .actions {flex-direction:column}
+  .campaign-switch .campaign-tabs a {padding:11px 10px 11px 14px}
+  .campaign-tabs .campaign-description {font-size:.8125rem}
+  .campaign-slide>.campaign-switch {margin-block:18px}
+}
+@media(max-width:360px){
+  .site-header .brand img {width:32px;height:32px}
+  .site-header.wrap {gap:5px}
+  .hero .actions .btn {padding-inline:12px;font-size:.88rem}
+}
