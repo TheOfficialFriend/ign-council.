@@ -1,0 +1,140 @@
+/* Official Friend — shared editorial identity, based on the original homepage. */
+.of-page {
+  --of-bg:#0F2A22; --of-text:#FFFFFF; --of-muted:#D9E4DC;
+  --of-accent:#FFD21A; --of-line:#537668; --of-panel:#16382e;
+  --of-red:#D42E22; --of-cream:#FFF4DC; --of-serif:Newsreader,Georgia,serif;
+  background:var(--of-bg); color:var(--of-cream); font:1rem/1.6 system-ui,sans-serif;
+}
+.of-page * {box-sizing:border-box}
+.of-page a:focus-visible,.of-page button:focus-visible,.of-page summary:focus-visible {outline:3px solid var(--of-accent);outline-offset:3px}
+.of-page .wrap {width:min(1072px,calc(100% - 48px));margin-inline:auto}
+.of-page .of-header {
+  width:min(1072px,calc(100% - 48px)); max-width:none;
+  display:flex; justify-content:space-between; align-items:center; gap:12px;
+  padding:28px 0 0; margin:0 auto; border:0; flex-wrap:nowrap;
+}
+.of-page .of-header .of-brand {
+  display:inline-flex; align-items:center; gap:12px; color:#FFD21A;
+  text-decoration:none; font:700 14px/1.25 system-ui,sans-serif; letter-spacing:3px; flex-shrink:1;
+}
+.of-page .of-header .of-brand img {width:50px;height:50px;object-fit:cover;border-radius:50%;background:transparent;flex:none;max-height:none}
+.of-page .of-header .site-menu {flex:none}
+.of-page .of-header .site-menu summary {border:1px solid #a68645;border-radius:8px;color:#f2c14e;font:700 1rem/1.25 system-ui,sans-serif}
+.of-page .of-header-actions {display:flex;align-items:center;gap:16px;margin-left:auto}
+.of-page .of-header-actions .shop-contact {color:#fff4dc;font-size:.86rem;white-space:nowrap}
+.of-page .of-footer {
+  width:min(1072px,calc(100% - 48px));max-width:none; margin:32px auto 0;
+  border-top:2px solid var(--of-red); padding:24px 0 44px; display:block;
+  color:var(--of-muted); font:400 .875rem/1.6 system-ui,sans-serif; text-align:left;
+}
+.of-page .of-footer .of-footer-brand {display:flex;align-items:center;gap:12px}
+.of-page .of-footer .of-footer-brand img {width:34px;height:34px;object-fit:cover;border-radius:50%;background:transparent;max-height:none}
+.of-page .of-footer .of-footer-tagline {margin:12px 0 0;color:var(--of-accent);font:800 .94rem/1.4 Georgia,serif;letter-spacing:.015em;text-transform:uppercase}
+.of-page .of-footer nav {display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0 0;justify-content:flex-start}
+.of-page .of-footer nav a {color:var(--of-muted);text-decoration:underline;text-underline-offset:.2em}
+.of-page main h1 {font-family:var(--of-serif);font-weight:600;line-height:.98;letter-spacing:-.045em;color:var(--of-text);text-shadow:none;text-transform:none;text-wrap:balance}
+.of-page main h1 em {color:var(--of-accent);font-style:normal}
+.of-page[data-of-page="studio"] .hero,.of-page[data-of-page="campaigns"] .hero {
+  text-align:left; padding:clamp(2.4rem,6vw,5.5rem) 0 clamp(2rem,5vw,4rem);
+}
+.of-page[data-of-page="studio"] .hero h1,.of-page[data-of-page="campaigns"] .hero h1 {
+  margin:0 0 24px;max-width:17ch;font:600 clamp(3rem,8.4vw,7.4rem)/.98 var(--of-serif);letter-spacing:-.045em;
+}
+.of-page[data-of-page="campaigns"] .hero h1 {font-size:clamp(3.35rem,9.4vw,8.25rem)}
+.of-page[data-of-page="studio"] .hero .status {margin-bottom:18px}
+.of-page[data-of-page="studio"] .hero .lead,.of-page[data-of-page="campaigns"] .campaign-statement {margin-left:0;margin-right:auto;text-align:left}
+.of-page[data-of-page="studio"] .hero .lead {color:var(--of-muted);max-width:58ch}
+.of-page[data-of-page="studio"] .hero .actions,.of-page[data-of-page="campaigns"] .hero .actions {justify-content:flex-start}
+.of-page[data-of-page="studio"] .hero .availability {text-align:left;margin-left:0}
+.of-page[data-of-page="studio"] .btn.primary,.of-page[data-of-page="campaigns"] .hero .btn.primary,.of-page[data-of-page="unseen-economy"] .hero .btn.primary {background:var(--of-accent);border-color:var(--of-accent);color:var(--of-bg)}
+.of-page[data-of-page="studio"] .btn,.of-page[data-of-page="campaigns"] .btn,.of-page[data-of-page="unseen-economy"] .btn {border-radius:8px}
+.of-page[data-of-page="studio"] .showcase {background:none;border:0;border-block:1px solid var(--of-line);border-radius:0;padding-inline:0}
+.of-page[data-of-page="studio"] .showcase h2 {color:var(--of-text)}
+.of-page[data-of-page="studio"] .benefits {gap:24px}
+.of-page[data-of-page="studio"] .benefit h3 {color:var(--of-text)}
+.of-page[data-of-page="studio"] .invite {background:transparent;color:var(--of-text);border:0;border-top:1px solid var(--of-line);border-radius:0;padding-left:0;padding-right:0;text-align:left}
+.of-page[data-of-page="studio"] .invite p {margin-left:0;color:var(--of-muted)}
+.of-page[data-of-page="studio"] .invite .actions {justify-content:flex-start}
+.of-page[data-of-page="studio"] .invite .primary {background:var(--of-accent);border-color:var(--of-accent);color:var(--of-bg)}
+.of-page[data-of-page="studio"] .invite .secondary {color:var(--of-text);border-color:#b49b62}
+.of-page[data-of-page="campaigns"] .film {border-radius:14px}
+.of-page[data-of-page="campaigns"] .film h2 {color:var(--of-text)}
+.of-page[data-of-page="campaigns"] .discover {gap:0;border-block:1px solid var(--of-line)}
+.of-page[data-of-page="campaigns"] .discovery-card {
+  border:0;border-radius:0;background:transparent;color:var(--of-text);
+}
+.of-page[data-of-page="campaigns"] .discovery-card + .discovery-card {border-top:1px solid var(--of-line)}
+.of-page[data-of-page="campaigns"] .discovery-card>summary {padding-inline:0;gap:18px}
+.of-page[data-of-page="campaigns"] .discovery-card>summary:hover {background:var(--of-panel)}
+.of-page[data-of-page="campaigns"] .discovery-card>summary h2 {color:var(--of-text)}
+.of-page[data-of-page="campaigns"] .discovery-card .discovery-toggle {color:var(--of-accent);border-color:transparent;font-size:1.5rem;border-radius:0}
+.of-page[data-of-page="campaigns"] .cream-card .discovery-body {background:var(--of-cream);color:var(--of-bg);border-radius:10px;margin-bottom:12px}
+.of-page[data-of-page="campaigns"] .gold-card .discovery-body {background:var(--of-panel);border-radius:10px;margin-bottom:12px}
+.of-page[data-of-page="campaigns"] .discovery-card[open]>summary {border-bottom:1px solid var(--of-line)}
+.of-page[data-of-page="campaigns"] .more {border-bottom:0}
+.of-page[data-of-page="unseen-economy"] #unseen-economy .research-hero {
+  background:none;border:0;border-radius:0;padding:clamp(2.4rem,6vw,5.5rem) 0 clamp(2rem,5vw,4rem);text-align:left;
+}
+.of-page[data-of-page="unseen-economy"] .research-hero:before,.of-page[data-of-page="unseen-economy"] .research-hero:after {display:none}
+.of-page[data-of-page="unseen-economy"] #unseen-economy .research-hero h1 {
+  font:600 clamp(3rem,8.4vw,7.4rem)/.98 var(--of-serif);letter-spacing:-.045em;margin:0;max-width:17ch;
+  text-transform:none;text-shadow:none;color:var(--of-text);
+}
+.of-page[data-of-page="unseen-economy"] #unseen-economy .research-hero .subtitle {margin:20px 0 0;color:var(--of-muted);max-width:55ch;font:400 clamp(1rem,1.8vw,1.2rem)/1.6 system-ui,sans-serif}
+.of-page[data-of-page="unseen-economy"] #unseen-economy .research-hero .actions {justify-content:flex-start}
+.of-page[data-of-page="unseen-economy"] .campaign-switch {background:none;border:0;border-radius:0;border-block:1px solid var(--of-line);padding:16px 0}
+.of-page[data-of-page="unseen-economy"] .campaign-switch .section-kicker {display:none}
+.of-page[data-of-page="unseen-economy"] .campaign-switch .campaign-tabs a {background:transparent;border:0;border-radius:0;padding-inline:0}
+.of-page[data-of-page="unseen-economy"] .campaign-tabs a[aria-current="page"] {box-shadow:none;color:var(--of-accent)}
+.of-page[data-of-page="unseen-economy"] .campaign-discovery {background:transparent;border:0;border-radius:0;border-block:1px solid var(--of-line)}
+.of-page[data-of-page="unseen-economy"] .campaign-discovery>summary {padding-inline:0;color:var(--of-text)}
+.of-page[data-of-page="store"] .shop-main {max-width:1120px;padding:clamp(2.4rem,6vw,5.5rem) 24px 24px;gap:clamp(22px,4vw,40px)}
+.of-page[data-of-page="store"] .shop-intro h1 {font:600 clamp(3rem,8.4vw,7.4rem)/.98 var(--of-serif);color:var(--of-text);margin:0}
+.of-page[data-of-page="store"] .shelf-bay:not(.maker-bay) {background:transparent;border:0;border-radius:0;padding:0;align-items:start}
+.of-page[data-of-page="store"] .shelf-edge {display:none}
+.of-page[data-of-page="store"] .jacket-gallery {background:#f2e9d6;color:#172721}
+.of-page[data-of-page="store"] #jacket-details {color:#172721}
+.of-page[data-of-page="store"] .jacket-intro h2,.of-page[data-of-page="store"] .maker-bay h2 {font-family:var(--of-serif)}
+.of-page[data-of-page="store"] .shop-experiment {background:transparent;border:0;border-block:1px solid var(--of-line);border-radius:0;padding:8px 0}
+.of-page[data-of-page="store"] .shop-experiment summary {color:var(--of-text);font:600 clamp(1.3rem,2.5vw,1.9rem)/1.25 var(--of-serif);padding-block:13px}
+.of-page[data-of-page="store"] .maker-bay {background:transparent;color:var(--of-text);border:0;border-top:1px solid var(--of-line);border-radius:0;padding:24px 0}
+.of-page[data-of-page="store"] .maker-bay a {background:var(--of-accent);color:var(--of-bg)}
+.of-page[data-of-page="people"] .of-header,.of-page[data-of-page="people"] .of-footer {width:100%}
+.of-page[data-of-page="people"] .people-main h1 {font:600 clamp(3rem,8.4vw,7.4rem)/.98 var(--of-serif);letter-spacing:-.045em;margin:0;max-width:17ch}
+.of-page[data-of-page="people"] .people-main .london-display {font:inherit;color:var(--of-accent);text-shadow:none;text-transform:none}
+.of-page[data-of-page="people"] .people-profiles {gap:24px}
+.of-page[data-of-page="people"] .people-profiles .community-card {background:none;border:0;border-top:1px solid var(--of-line);border-radius:0;padding:20px 0}
+.of-page[data-of-page="solutions"] main,.of-page[data-of-page="contact"] main {padding:clamp(2.4rem,6vw,5.5rem) 0 28px}
+.of-page[data-of-page="solutions"] main h1,.of-page[data-of-page="contact"] main h1 {font:600 clamp(3rem,8.4vw,7.4rem)/.98 var(--of-serif);max-width:17ch;letter-spacing:-.045em}
+.of-page[data-of-page="contact"] main>.eyebrow {margin:0 0 14px}
+.of-page[data-of-page="solutions"] .services {border:0;border-radius:0;background:none;border-block:1px solid var(--of-line);padding:25px 0;margin:34px 0}
+.of-page[data-of-page="solutions"] .service-track {border:0;border-radius:0;border-block:1px solid var(--of-line)}
+.of-page[data-of-page="solutions"] .services-title {color:var(--of-text)}
+.of-page[data-of-page="solutions"] .services-title img {display:none}
+.of-page[data-of-page="contact"] .contact-card {background:none;border:0;border-top:1px solid var(--of-line);border-radius:0;padding:24px 0 0}
+.of-page[data-of-page="contact"] .submit-button {background:var(--of-accent);color:var(--of-bg)}
+.of-page[data-of-page="policy"] {color:var(--of-muted);background:var(--of-bg);font-size:1rem}
+.of-page[data-of-page="policy"] main,.of-page[data-of-page="policy"] header nav,.of-page[data-of-page="policy"] footer div {width:min(90%,760px)}
+.of-page[data-of-page="policy"] h1 {font:600 clamp(2.7rem,7vw,5.25rem)/1 var(--of-serif);color:var(--of-text)}
+.of-page[data-of-page="policy"] h2 {color:var(--of-text);font:600 1.55rem/1.15 var(--of-serif)}
+.of-page[data-of-page="policy"] small {color:var(--of-accent)}
+.of-page[data-of-page="policy"] section {border-color:var(--of-line)}
+.of-page[data-of-page="policy"] aside {background:var(--of-cream);color:var(--of-bg)}
+.of-page[data-of-page="policy"] footer {border-top:2px solid var(--of-red)}
+@media(max-width:700px){
+  .of-page .wrap,.of-page .of-header,.of-page .of-footer {width:calc(100% - 32px)}
+  .of-page .of-header {padding-top:20px;gap:8px}
+  .of-page .of-header .of-brand {font-size:clamp(.65rem,3vw,.85rem);letter-spacing:.1em;gap:8px}
+  .of-page .of-header .of-brand img {width:38px;height:38px}
+  .of-page .of-header .site-menu summary {padding-inline:.65rem;font-size:.93rem}
+  .of-page .of-header-actions {gap:8px;flex-wrap:wrap;justify-content:flex-end}
+  .of-page .of-header-actions .shop-contact {font-size:.75rem}
+  .of-page[data-of-page="studio"] .hero h1,.of-page[data-of-page="campaigns"] .hero h1,.of-page[data-of-page="unseen-economy"] #unseen-economy .research-hero h1,.of-page[data-of-page="people"] .people-main h1,.of-page[data-of-page="solutions"] main h1,.of-page[data-of-page="contact"] main h1,.of-page[data-of-page="store"] .shop-intro h1 {font-size:clamp(2.55rem,10vw,4.25rem)}
+  .of-page[data-of-page="campaigns"] .hero h1 {font-size:clamp(3rem,12vw,4.6rem)}
+  .of-page[data-of-page="store"] .shop-main {padding-inline:16px}
+  .of-page[data-of-page="studio"] .hero .btn,.of-page[data-of-page="campaigns"] .hero .btn,.of-page[data-of-page="studio"] .invite .btn {margin-inline:0}
+  .of-page[data-of-page="studio"] .hero .actions,.of-page[data-of-page="campaigns"] .hero .actions {align-items:flex-start}
+  .of-page[data-of-page="campaigns"] .discovery-card>summary {gap:12px}
+  .of-page[data-of-page="people"] .of-header,.of-page[data-of-page="people"] .of-footer {width:100%}
+}
+@media(max-width:360px){.of-page[data-of-page="store"] .of-header {flex-wrap:wrap}.of-page[data-of-page="store"] .of-header-actions{margin-left:0}.of-page .of-header .of-brand img{width:32px;height:32px}}
