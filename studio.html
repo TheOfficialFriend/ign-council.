@@ -151,21 +151,40 @@ footer .signature{color:var(--gold)}
 .studio-preview{margin:22px auto 0;padding:clamp(14px,3vw,32px);border:1px solid #38584c;border-radius:18px;background:#14332b;text-align:center}
 #studio .studio-preview h2,#studio .studio-purpose h2{margin:0;color:#fff3d9;font:600 clamp(1.45rem,3vw,2.15rem)/1.15 Newsreader,Georgia,serif;letter-spacing:-.025em;text-wrap:balance}
 .studio-gallery{max-width:840px;margin:auto}
-.studio-gallery-controls:not([hidden]){display:flex;justify-content:center;align-items:center;gap:clamp(8px,2vw,22px);margin:16px auto;color:#dce6dd;font-size:.9rem;font-variant-numeric:tabular-nums}
-.studio-gallery-controls button{min-height:44px;padding:8px 16px;border-radius:24px;border:1px solid #987d45;color:#ffdb90;background:#223c30;font:600 .875rem system-ui}
-.studio-gallery-controls button:disabled{opacity:.6;cursor:default}
-.studio-gallery-controls button:enabled:hover{background:#354c36}
-#studio :is(a,button,.studio-track):focus-visible{outline:3px solid #ffdb90;outline-offset:3px}
-.studio-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:13px;background:#0a211c;border:1px solid #3a594f}
-.studio-track::-webkit-scrollbar{display:none}
-.studio-shot{margin:0;flex:0 0 100%;min-width:0;scroll-snap-align:start;display:flex;flex-direction:column}
-.studio-shot a{display:flex;align-items:center;justify-content:center;height:clamp(180px,63vw,375px);padding:clamp(8px,2vw,18px);background:radial-gradient(ellipse,#35432d,transparent 72%);cursor:zoom-in}
-#studio .studio-shot a:focus-visible{outline-offset:-4px}
-.studio-shot img{width:100%;height:100%;object-fit:contain}
-.studio-panel{position:relative;overflow:hidden;aspect-ratio:1.37;max-width:100%;width:min(100%,80vw,460px);height:auto;flex:none;border-radius:9px;background:#faf7ef}
-
-.studio-panel img{position:absolute;width:131%;max-width:none;height:auto;left:-28%;top:-20%}
-.studio-shot figcaption{flex:1;display:grid;align-items:center;margin:0;padding:12px 16px;border-top:1px solid #365549;font:400 .9rem/1.45 system-ui;color:#e1ebe2;text-wrap:balance}
+#studio .studio-preview{background:radial-gradient(ellipse 330px 360px at 50% 46%,#87652d66,transparent 95%),#102e26}
+.studio-phone{
+  position:relative;isolation:isolate;container-type:inline-size;
+  width:min(100%,292px);aspect-ratio:1/1.94;margin:30px auto 22px;
+  border-radius:16% / 8.25%;background:linear-gradient(118deg,#aaa89f,#363737 10%,#080909 34%,#8b8a81 55%,#121313 79%,#636563);
+  box-shadow:0 24px 35px -15px #030f0ceb,0 0 56px #ffd47717,inset 0 0 0 1px #b4ada373;
+}
+.studio-phone::before{content:"";position:absolute;inset:3px;border-radius:inherit;background:#050606;box-shadow:inset 0 0 0 1px #353636}
+.studio-phone::after{content:"";position:absolute;width:3px;height:13%;right:-2px;top:29%;border-radius:0 2px 2px 0;background:linear-gradient(#777,#191a1a,#555);z-index:-1}
+.phone-glass{position:absolute;inset:3.6cqw;overflow:hidden;border-radius:12.7cqw;background:#faf8f0;text-align:left;color:#102e26;font:500 4cqw/1.4 system-ui}
+.phone-glass::before{content:"";position:absolute;top:3.2cqw;left:35%;width:30%;height:7cqw;border-radius:9cqw;background:radial-gradient(circle at 86% 50%,#27384d 0 3%,#111 5%,#060606 9%);z-index:1}
+.phone-glass::after{content:"";position:absolute;bottom:2.5cqw;left:33%;width:34%;height:1.2cqw;border-radius:10px;background:#142b25}
+.phone-brand{display:flex;align-items:center;gap:3cqw;padding:17cqw 5cqw 5cqw;border-bottom:1px solid #dfdfd3;font:700 4.1cqw/1.15 system-ui;letter-spacing:-.03em}
+.phone-brand img{width:9cqw;height:9cqw;border-radius:50%}
+.phone-scene{position:absolute;inset:38cqw 0 9cqw;margin:0;opacity:0;transition:opacity .75s ease}
+.phone-scene.is-visible,.phone-caption.is-visible{opacity:1}
+.phone-scene .feature-label{display:block;margin:0 6cqw 3cqw;color:#77602d;font:750 3.5cqw/1.4 system-ui;text-transform:uppercase;letter-spacing:.12em}
+.phone-scene strong{display:block;margin:0 6cqw;font:600 9.4cqw/1 Newsreader,Georgia,serif;letter-spacing:-.045em}
+.phone-crop{display:block;position:absolute;left:4%;width:92%;top:34cqw;overflow:hidden;border-radius:4cqw;box-shadow:0 0 0 1px #d7dccc,0 6px 12px #102e260d}
+.phone-crop img{position:absolute;max-width:none;height:auto}
+.phone-accounts{aspect-ratio:1.29}
+.phone-accounts img{width:143%;left:-32%;top:-30%}
+.phone-compose{aspect-ratio:2.04}
+.phone-compose img{width:139%;left:-21.2%;top:-40%}
+.phone-calendar{aspect-ratio:1.25}
+.phone-calendar img{width:220%;left:-9%;top:-14%}
+.phone-launch{aspect-ratio:1.58}
+.phone-launch img{width:220%;left:-113%;top:-42%}
+.phone-scene small{position:absolute;top:111cqw;left:6cqw;right:6cqw;color:#385449;font:500 4.25cqw/1.45 system-ui}
+.phone-scene:nth-of-type(2) small{top:86cqw}
+.phone-scene:nth-of-type(4) small{top:98cqw}
+.phone-captions{display:grid;max-width:42ch;margin:auto;color:#e3e9e4;font:500 .94rem/1.5 system-ui;text-wrap:balance}
+.phone-caption{grid-area:1/1;opacity:0;transition:opacity .75s ease}
+@media(prefers-reduced-motion:reduce){.phone-scene,.phone-caption{transition:none}}
 .studio-gallery .beta-link{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:46px;margin:18px auto 0;padding:10px 20px;border-radius:30px;background:#ffdc91;color:#10271f;text-decoration:none;font:700 .94rem/1.35 system-ui}
 .studio-gallery .beta-link:hover{background:#ffecc0}
 .studio-purpose{margin-block:clamp(28px,4vw,42px)}
@@ -178,7 +197,7 @@ footer .signature{color:var(--gold)}
 .studio-pillars p{margin:0;color:#d6e2da;font:400 .94rem/1.5 system-ui}
 .studio-invite{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 16px;text-align:center;border-block:1px solid #806e42;padding:12px 14px;background:linear-gradient(100deg,#393a22,#1b3329);color:#ffe1a1}
 .studio-invite a{display:inline-flex;align-items:center;min-height:44px;color:#fff3da;font-weight:700;text-underline-offset:4px}
-@media(max-width:760px){.studio-pillars{grid-template-columns:1fr;gap:10px}.studio-pillars article{padding:15px}.studio-gallery-controls button{padding-inline:10px}.studio-shot figcaption{font-size:.84rem;padding:11px}.studio-preview{margin-top:18px}}
+@media(max-width:760px){.studio-pillars{grid-template-columns:1fr;gap:10px}.studio-pillars article{padding:15px}.studio-preview{margin-top:18px}}
 </style><link rel="stylesheet" href="campaign-intros.css"></head><body><header class="wrap site-header"><a class="brand" data-referral-link href="/"><img src="official-friend-lantern-illustrated.webp" alt="" style="border-radius:50%;aspect-ratio:1;object-fit:cover">OFFICIAL FRIEND</a><details class="site-menu"><summary>Menu <span aria-hidden="true"></span></summary><nav aria-label="Main navigation">
       <a data-referral-link href="/">Home · About us</a>
       <a data-referral-link href="studio.html" aria-current="page">Official Friend Studio</a>
@@ -189,18 +208,18 @@ footer .signature{color:var(--gold)}
       <a href="contact.html">Contact</a>
     </nav></details></header><main><article class="campaign-slide" id="studio" aria-label="Official Friend Studio"><section class="wrap hero studio-hero"><p class="eyebrow">Official Friend · Private beta</p><h1 class="display-title">Official Friend Studio</h1><p class="subtitle">Create once. Publish everywhere. For free.</p><div class="actions"><a class="btn primary" href="https://official-friend-studio.ai.studio/">Open Official Friend Studio <span aria-hidden="true">↗</span></a><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfjSzc-cpC8aM8hYaWXc6lM0PsDfNqp5h3QscF-dcwhdqGAzw/viewform">Ask for a place <span aria-hidden="true">→</span></a></div><p class="beta-note">Currently available to invited accounts only.</p></section><section class="wrap studio-preview" aria-labelledby="preview-heading">
 <h2 id="preview-heading">Digital independence for everyone.</h2>
-<div class="studio-gallery" aria-label="Official Friend Studio screenshots">
-<div class="studio-gallery-controls" role="group" aria-label="Screenshot navigation" hidden>
-<button type="button" data-studio-step="-1" aria-controls="studio-track">‹ Previous</button>
-<span class="studio-slide-count" aria-live="polite" aria-atomic="true">1 / 4</span>
-<button type="button" data-studio-step="1" aria-controls="studio-track">Next ›</button>
-</div>
-<div class="studio-track" id="studio-track" tabindex="0" role="region" aria-label="Studio screenshots carousel; swipe or use arrow keys to browse">
-<figure class="studio-shot"><a href="studio-social-accounts.webp" target="_blank" rel="noopener"><span class="studio-panel"><img src="studio-social-accounts.webp" alt="Official Friend Studio Social accounts screen with YouTube private video uploads and Instagram, Facebook, TikTok, LinkedIn, X and Threads listed as coming soon" width="1180" height="832" loading="eager"></span></a><figcaption>YouTube uploads are private during the beta. More channels are planned.</figcaption></figure>
-<figure class="studio-shot"><a href="studio-composer.jpg" target="_blank" rel="noopener"><img src="studio-composer.jpg" alt="Official Friend Studio post composer showing media upload and caption fields" width="950" height="470" loading="lazy"></a><figcaption>Create a post in the Studio workspace.</figcaption></figure>
-<figure class="studio-shot"><a href="studio-calendar.jpg" target="_blank" rel="noopener"><img src="studio-calendar.jpg" alt="Official Friend Studio editorial calendar showing month view and status filters" width="1400" height="560" loading="lazy"></a><figcaption>Plan publishing dates in the editorial calendar.</figcaption></figure>
-<figure class="studio-shot"><a href="studio-app-home.jpg" target="_blank" rel="noopener"><img src="studio-app-home.jpg" alt="Official Friend Studio public private-beta landing page showing the campaign planning preview" width="1257" height="531" loading="lazy"></a><figcaption>Preview a campaign on the Studio welcome screen.</figcaption></figure>
-</div>
+<div class="studio-gallery">
+<div class="studio-phone" aria-hidden="true"><div class="phone-glass">
+<div class="phone-brand"><img src="official-friend-lantern-illustrated.webp" alt="">Official Friend Studio</div>
+<figure class="phone-scene is-visible"><span class="feature-label">Channels</span><strong>Connect your<br>accounts</strong><span class="phone-crop phone-accounts"><img src="studio-social-accounts.webp" alt=""></span><small>YouTube uploads are private during the beta. More channels are planned.</small></figure>
+<figure class="phone-scene"><span class="feature-label">Composer</span><strong>Create<br>a post</strong><span class="phone-crop phone-compose"><img src="studio-composer.jpg" alt=""></span><small>Choose a photo or video, then write the caption you want to share.</small></figure>
+<figure class="phone-scene"><span class="feature-label">Calendar</span><strong>Plan your<br>month</strong><span class="phone-crop phone-calendar"><img src="studio-calendar.jpg" alt=""></span><small>Use the calendar to choose a date for your next post.</small></figure>
+<figure class="phone-scene"><span class="feature-label">Campaigns</span><strong>Review your<br>campaign</strong><span class="phone-crop phone-launch"><img src="studio-app-home.jpg" alt=""></span><small>Check the image and the timing before sharing your work.</small></figure>
+</div></div>
+<div class="phone-captions"><span class="phone-caption is-visible">See which channels are available.</span>
+<span class="phone-caption">Bring your media and captions together.</span>
+<span class="phone-caption">See your publishing schedule at a glance.</span>
+<span class="phone-caption">Preview a campaign before it goes live.</span></div>
 <a class="beta-link" href="https://official-friend-studio.ai.studio/">Open Official Friend Studio <span aria-hidden="true">↗</span></a>
 </div>
 </section>
@@ -215,35 +234,29 @@ footer .signature{color:var(--gold)}
 </section>
 <aside class="wrap studio-invite"><span>Studio is in private beta.</span><a href="contact.html" data-referral-link>Tell us what you need →</a></aside>
 <section class="wrap campaign-switch" aria-label="Explore campaigns"><p class="display-title section-kicker">More from Official Friend</p><h2>Explore our other campaigns</h2><div class="campaign-tabs" role="group" aria-label="Choose a campaign"><a href="campaigns.html" data-referral-link><span><span class="campaign-number">01 ·</span> Marketing Genius</span><span class="campaign-description">Can a jacket turn strangers into friends?</span><span class="campaign-arrow" aria-hidden="true">→</span></a><a href="unseen-economy.html" data-referral-link><span><span class="campaign-number">02 ·</span> The Unseen Economy</span><span class="campaign-description">Who gets left behind as business goes digital?</span><span class="campaign-arrow" aria-hidden="true">→</span></a><a href="studio.html" data-referral-link aria-current="page"><span><span class="campaign-number">03 ·</span> Official Friend Studio</span><span class="campaign-description">Create once. Publish everywhere.</span><span class="campaign-arrow" aria-hidden="true">→</span></a></div></section></article><section class="section wrap more" aria-label="Other Official Friend initiatives"><article><p class="eyebrow muted">For businesses</p><h3>Digital support</h3><p>Helping independent businesses build and improve their digital presence.</p><a href="https://officialfriend.co.uk/solutions.html">Explore our solutions →</a></article></section></main><footer class="wrap"><p class="eyebrow">Official Friend · London</p><p class="signature">Brought to you by the power of friendship.</p><p class="fine">© 2026 Official Friend</p></footer><script>const referral=new URLSearchParams(location.search).get('ref');if(referral){for(const link of document.querySelectorAll('[data-referral-link],a[href*="store.html"]')){const destination=new URL(link.href);destination.searchParams.set('ref',referral);link.href=destination.href;}}</script><script>
-const galleryControls=document.querySelector('.studio-gallery-controls');
-const studioTrack=document.querySelector('.studio-track');
-if(galleryControls && studioTrack){
-  const slides=[...studioTrack.children];
-  const buttons=[...galleryControls.querySelectorAll('[data-studio-step]')];
-  const status=galleryControls.querySelector('.studio-slide-count');
-  const activeIndex=()=>Math.max(0,Math.min(slides.length-1,Math.round(studioTrack.scrollLeft/(studioTrack.clientWidth||1))));
-  function updateControls(){
-    if(!studioTrack.clientWidth)return;
-    const index=activeIndex();
-    const label=(index+1)+' / '+slides.length;
-    if(status.textContent!==label)status.textContent=label;
-    buttons[0].disabled=index===0;
-    buttons[1].disabled=index===slides.length-1;
+(() => {
+  const phone = document.querySelector('.studio-phone');
+  const scenes = phone.querySelectorAll('.phone-scene');
+  const captions = document.querySelectorAll('.phone-caption');
+  const quiet = matchMedia('(prefers-reduced-motion: reduce)');
+  let current = 0, timer, visible = false;
+  function rotate() {
+    const next = (current + 1) % scenes.length;
+    for (const group of [scenes,captions]) {
+      group[current].classList.remove('is-visible');
+      group[next].classList.add('is-visible');
+    }
+    current = next;
   }
-  function move(step){
-    const next=Math.max(0,Math.min(slides.length-1,activeIndex()+step));
-    studioTrack.scrollTo({left:next*studioTrack.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  function sync() {
+    clearInterval(timer);
+    if (visible && !document.hidden && !quiet.matches) timer = setInterval(rotate,6000);
   }
-  buttons.forEach(button=>button.addEventListener('click',()=>move(Number(button.dataset.studioStep))));
-  studioTrack.addEventListener('keydown',event=>{
-    if(event.target!==studioTrack || !['ArrowLeft','ArrowRight'].includes(event.key))return;
-    event.preventDefault();
-    move(event.key==='ArrowRight'?1:-1);
-  });
-  studioTrack.addEventListener('scroll',updateControls,{passive:true});
-  window.addEventListener('resize',updateControls);
-
-  galleryControls.hidden=false;
-  updateControls();
-}
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    sync();
+  }).observe(phone);
+  document.addEventListener('visibilitychange',sync);
+  quiet.addEventListener('change',sync);
+})();
 </script></body></html>
