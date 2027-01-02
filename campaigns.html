@@ -21,9 +21,12 @@
 @media(max-width:740px){.discovery-card>summary{grid-template-columns:64px minmax(0,1fr) 34px;gap:12px;padding:11px;min-height:86px}.discovery-thumb{width:64px;height:64px}.discovery-toggle{width:32px;height:32px;font-size:1.2rem}.discovery-thumb.symbol{font-size:1.9rem}.lab-symbol{font-size:1.6rem}.discovery-card>summary h2{font-size:clamp(1.18rem,4.7vw,1.6rem)}.discovery-body .jacket .products{grid-row:1}.discovery-body .characters .duo{grid-template-columns:repeat(2,minmax(0,1fr))}.discovery-body .characters .portrait img{aspect-ratio:3/4}}
 @media(max-width:380px){.discovery-card>summary{grid-template-columns:52px minmax(0,1fr) 29px;gap:9px}.discovery-thumb{width:52px;height:54px}.discovery-toggle{width:29px;height:29px}.discovery-card>summary h2{font-size:1.15rem}.discovery-body .characters .duo{grid-template-columns:1fr}}
 .campaign-statement{max-width:40ch;margin:0 auto 28px;color:#fff4dc;font:600 clamp(1.15rem,2.5vw,1.75rem)/1.4 var(--serif);text-wrap:balance}.campaign-statement strong{color:#ffda87;font-weight:600}.campaign-statement strong::before{content:"";display:block}@media(max-width:420px){.campaign-statement{font-size:clamp(1.15rem,5vw,1.35rem);margin-bottom:20px}}
-</style></head>
-<body>
-<header class="wrap site-header"><a class="brand" data-referral-link href="/"><img src="official-friend-lantern-illustrated.webp" alt="" style="border-radius:50%;aspect-ratio:1;object-fit:cover">OFFICIAL FRIEND</a><details class="site-menu"><summary>Menu <span aria-hidden="true"></span></summary><nav aria-label="Main navigation">
+</style><link rel="stylesheet" href="official-friend-brand.css?v=1">
+</head>
+<body class="of-page" data-of-page="campaigns">
+<header class="of-header"><a class="of-brand" data-referral-link href="/"><img src="official-friend-lantern-illustrated.webp" width="50" height="50" alt="">OFFICIAL FRIEND</a><details class="site-menu">
+    <summary>Menu <span aria-hidden="true"></span></summary>
+    <nav aria-label="Main navigation">
       <a data-referral-link href="/">Home · About us</a>
       <a data-referral-link href="studio.html">Official Friend Studio</a>
       <a data-referral-link href="campaigns.html" aria-current="page">Campaigns</a>
@@ -31,7 +34,8 @@
       <a data-referral-link href="people.html">People</a>
       <a href="solutions.html">Solutions</a>
       <a href="contact.html">Contact</a>
-    </nav></details></header>
+    </nav>
+  </details></header>
 <main id="experiment-001">
 <section class="hero wrap" aria-labelledby="hero-heading">
 <h1 id="hero-heading">Do you want to be my <em>official friend?</em></h1>
@@ -67,7 +71,7 @@
 </section>
 <section class="more wrap" aria-label="Explore other campaigns"><strong>More from Official Friend</strong><nav><a href="unseen-economy.html" data-referral-link>The Unseen Economy →</a><a href="studio.html" data-referral-link>Official Friend Studio →</a></nav></section>
 </main>
-<footer class="wrap"><div><strong>Official Friend · London</strong><p class="signature">Brought to you by the power of friendship.</p><p>© 2027 Official Friend</p></div><nav aria-label="Official Friend links"><a href="/" data-referral-link>Home</a><a href="store.html" data-referral-link>Store</a><a href="solutions.html">Solutions</a><a href="contact.html">Contact</a></nav></footer>
+<footer class="of-footer"><div class="of-footer-brand"><img src="official-friend-lantern-illustrated.webp" width="34" height="34" alt="" loading="lazy"><span>The Official Friend &copy; 2027</span></div><p class="of-footer-tagline">Brought to you by the power of friendship.</p><nav aria-label="Studio policies"><a href="studio-privacy.html">Studio Privacy Policy</a><a href="studio-terms.html">Studio Terms of Service</a></nav></footer>
 <script>const referral=new URLSearchParams(location.search).get('ref');if(referral){for(const link of document.querySelectorAll('[data-referral-link],a[href*="store.html"]')){const destination=new URL(link.href);destination.searchParams.set('ref',referral);link.href=destination.href;}}</script>
 <script>
 (() => {
